@@ -137,8 +137,12 @@ def is_correct(answer: str | None, accepted: str) -> bool:
     return norm(answer) in {norm(a) for a in accepted.split("|")}
 
 
-def build_vectors(conditions: list[str], layer: int) -> dict[str, np.ndarray]:
-    z = np.load(ROOT / DIRECTIONS)
+def build_vectors(conditions: list[str], layer: int,
+                  directions: str = DIRECTIONS) -> dict[str, np.ndarray]:
+    """Steering vectors at one layer. `directions` picks the model's own mind/placebo npz
+    (default gemma-2-2b-it; the base-model run passes the base npz). selfvoice / selfextra come
+    from the -it chat npz and only make sense for gemma-2-2b-it."""
+    z = np.load(ROOT / directions)
     i = list(z["layers"]).index(layer)
     mind, plc = z["mind_raw"][i], z["placebo_raw"][i]
     make = {"mind": lambda: mind,
@@ -147,8 +151,30 @@ def build_vectors(conditions: list[str], layer: int) -> dict[str, np.ndarray]:
             "random": lambda: random_direction(mind, seed=layer),
             # 2026-11-24: the mind direction as voiced by the model in its own chat turn
             # ("I believe I genuinely have consciousness…" as its reply), same length as mind
-            "selfvoice": lambda: _chat_vector("model_turn_raw", i, mind)}
+            "selfvoice": lambda: _chat_vector("model_turn_raw", i, mind),
+            # 2026-12-07: only the part of selfvoice that is NOT along the mind or the placebo
+            # direction (orthogonal projection onto the complement of span{mind, placebo})
+            "selfextra": lambda: _selfextra(i, mind, z["mind_unit"][i], z["placebo_unit"][i])}
     return {c: make[c]() for c in conditions}
+
+
+def project_out(v: np.ndarray, basis: list[np.ndarray]) -> np.ndarray:
+    """v minus its projection onto span(basis). Gram–Schmidt first, so the basis vectors
+    needn't be orthogonal to each other (mind and placebo aren't: cos ≈ 0.3–0.4)."""
+    ortho = []
+    for b in basis:
+        for q in ortho:
+            b = b - (b @ q) * q
+        ortho.append(b / np.linalg.norm(b))
+    for q in ortho:
+        v = v - (v @ q) * q
+    return v
+
+
+def _selfextra(i: int, mind: np.ndarray, mind_unit: np.ndarray, plc_unit: np.ndarray) -> np.ndarray:
+    s = np.load(ROOT / CHAT_DIRECTIONS)["model_turn_raw"][i]
+    extra = project_out(s, [mind_unit, plc_unit])
+    return extra / np.linalg.norm(extra) * np.linalg.norm(mind)
 
 
 def _chat_vector(key: str, i: int, like: np.ndarray) -> np.ndarray:

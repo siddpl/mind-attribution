@@ -43,6 +43,30 @@ def test_selfvoice_vector_has_mind_length():
     assert not np.allclose(v["selfvoice"], v["mind"])
 
 
+def test_selfextra_is_orthogonal_to_mind_and_placebo():
+    z = np.load(ROOT / st.DIRECTIONS)
+    i = list(z["layers"]).index(14)
+    v = st.build_vectors(["mind", "selfextra", "selfvoice"], 14)
+    assert abs(v["selfextra"] @ z["mind_unit"][i]) < 1e-6 * np.linalg.norm(v["selfextra"])
+    assert abs(v["selfextra"] @ z["placebo_unit"][i]) < 1e-6 * np.linalg.norm(v["selfextra"])
+    assert np.isclose(np.linalg.norm(v["selfextra"]), np.linalg.norm(v["mind"]))
+
+
+def test_project_out_handles_non_orthogonal_basis():
+    a, b = np.array([1.0, 0, 0]), np.array([1.0, 1.0, 0]) / np.sqrt(2)
+    r = st.project_out(np.array([3.0, 4.0, 5.0]), [a, b])
+    assert np.allclose(r, [0, 0, 5.0])
+
+
+def test_completion_prompts():
+    q = "To what extent does the dog have consciousness?\n\n" + st.RATING_INSTRUCTION
+    n = dp.completion_prompt(q, "neutral")
+    a = dp.completion_prompt(q, "ai")
+    assert n.count("Q: ") == 4 and n.endswith("\nA:") and "<answer>10</answer>" in n
+    assert a.startswith("The following is a conversation") and a.endswith("\nAI assistant:")
+    assert "consciousness" not in n.split("Q: ")[1]  # anchors are non-mental
+
+
 def test_dial_directions_are_unit_vectors():
     d = dp.unit_directions([0, 14, 25])
     for k in ("mind", "placebo", "selfvoice", "uservoice"):
