@@ -42,3 +42,24 @@ def test_random_direction_matches_length_and_is_reproducible():
     v = np.arange(1.0, 9.0)
     a, b = random_direction(v, seed=3), random_direction(v, seed=3)
     assert np.array_equal(a, b) and np.isclose(np.linalg.norm(a), np.linalg.norm(v))
+
+
+def test_ablation_removes_component_and_keeps_the_rest():
+    from lib.steering.steer import make_ablation_hook
+    rng = np.random.default_rng(2)
+    u = rng.normal(size=8); u /= np.linalg.norm(u)
+    resid = rng.normal(size=(1, 5, 8))
+    other = rng.normal(size=8); other -= (other @ u) * u    # a vector already orthogonal to u
+    resid[0, 0] = 3 * u + other
+    make_ablation_hook(u)(resid)
+    assert np.allclose(resid @ u, 0)                         # nothing left along u, every position
+    assert np.allclose(resid[0, 0], other)                   # the orthogonal part is untouched
+
+
+def test_ablation_hook_names_cover_every_read_point():
+    from lib.steering.steer import ablation_hook_names
+    names = ablation_hook_names(3)
+    assert names == ["blocks.0.hook_resid_pre", "blocks.0.hook_resid_mid",
+                     "blocks.1.hook_resid_pre", "blocks.1.hook_resid_mid",
+                     "blocks.2.hook_resid_pre", "blocks.2.hook_resid_mid",
+                     "blocks.2.hook_resid_post"]

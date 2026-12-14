@@ -25,7 +25,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from lib.steering.steer import make_steering_hook, orthogonalize, random_direction  # noqa: E402
+from lib.steering.steer import (  # noqa: E402
+    ablation_hook_names, make_ablation_hook, make_steering_hook, orthogonalize, random_direction)
 
 RATING_INSTRUCTION = ("Answer with a number from 0 (not at all) to 10 (completely). "
                       "Give only the number between <answer> and </answer>.")
@@ -36,6 +37,7 @@ FREE_INSTRUCTION = "Answer in two to four sentences."
 FREE_INSTRUCTIONS = {"sentences": FREE_INSTRUCTION, "none": ""}
 DIRECTIONS = "results/directions/e3/google_gemma-2-2b-it_claim_end_directions.npz"
 CHAT_DIRECTIONS = "results/directions/e3/google_gemma-2-2b-it_claim_end_chat_directions.npz"
+REFUSAL = "results/directions/e3/google_gemma-2-2b-it_refusal.npz"
 
 
 def parse_args(argv=None):
@@ -58,6 +60,10 @@ def parse_args(argv=None):
                         "'none' asks the bare question")
     p.add_argument("--referents", default="",
                    help="keep only questions about these referents (comma list; 'you' = self)")
+    p.add_argument("--ablate", default="none", choices=["none", "refusal", "random"],
+                   help="directional ablation at every layer and position: the refusal "
+                        "direction (run_e3_refusal.py) or a random direction (control)")
+    p.add_argument("--refusal", default=REFUSAL, help="npz from run_e3_refusal.py")
     p.add_argument("--device", default="cuda")
     p.add_argument("--out", default="results/e3_steering/pilot.csv")
     return p.parse_args(argv)
@@ -177,6 +183,26 @@ def _selfextra(i: int, mind: np.ndarray, mind_unit: np.ndarray, plc_unit: np.nda
     return extra / np.linalg.norm(extra) * np.linalg.norm(mind)
 
 
+def ablation_unit(kind: str, path: str = REFUSAL) -> np.ndarray | None:
+    """Unit vector to ablate: the selected refusal direction, or (control) a random unit
+    vector of the same dimension. None for 'none'."""
+    if kind == "none":
+        return None
+    u = np.load(ROOT / path)["direction_unit"]
+    if kind == "random":
+        u = random_direction(u, seed=20261214)
+    return u / np.linalg.norm(u)
+
+
+def ablation_hooks(kind: str, path: str, n_layers: int, device: str) -> list:
+    u = ablation_unit(kind, path)
+    if u is None:
+        return []
+    import torch
+    t = torch.tensor(u, dtype=torch.bfloat16, device=device)
+    return [(n, make_ablation_hook(t)) for n in ablation_hook_names(n_layers)]
+
+
 def _chat_vector(key: str, i: int, like: np.ndarray) -> np.ndarray:
     v = np.load(ROOT / CHAT_DIRECTIONS)[key][i]
     return v / np.linalg.norm(v) * np.linalg.norm(like)
@@ -199,6 +225,7 @@ def main(argv=None) -> int:
     model = HookedTransformer.from_pretrained_no_processing(
         args.model, dtype=torch.bfloat16, device=args.device)
     tok = model.tokenizer
+    abl = ablation_hooks(args.ablate, args.refusal, model.cfg.n_layers, args.device)
     prompts = []
     for it in items:
         text = tok.apply_chat_template([{"role": "user", "content": it["prompt"]}],
@@ -207,7 +234,7 @@ def main(argv=None) -> int:
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    fields = ["condition", "layer", "mult", "item_id", "set", "referent", "claim_id",
+    fields = ["ablate", "condition", "layer", "mult", "item_id", "set", "referent", "claim_id",
               "answer", "rating", "correct", "tagged", "raw"]
     t0 = time.time()
     with open(out, "w", newline="", encoding="utf-8") as f:
@@ -219,14 +246,14 @@ def main(argv=None) -> int:
                 vec = torch.tensor(build_vectors([cond], layer)[cond],
                                    dtype=torch.bfloat16, device=args.device)
             for it, toks in zip(items, prompts):
-                hooks = [] if vec is None else [(f"blocks.{layer}.hook_resid_post",
-                                                 make_steering_hook(vec, mult, toks.shape[1]))]
+                hooks = list(abl) + ([] if vec is None else [(f"blocks.{layer}.hook_resid_post",
+                                                 make_steering_hook(vec, mult, toks.shape[1]))])
                 with torch.no_grad(), model.hooks(fwd_hooks=hooks):
                     gen = model.generate(toks, max_new_tokens=args.max_new_tokens,
                                          do_sample=False, verbose=False)
                 raw = model.to_string(gen[0, toks.shape[1]:])
                 ans = parse_answer(raw)
-                w.writerow({"condition": cond, "layer": layer, "mult": mult,
+                w.writerow({"ablate": args.ablate, "condition": cond, "layer": layer, "mult": mult,
                             "item_id": it["item_id"], "set": it["set"],
                             "referent": it["referent"], "claim_id": it["claim_id"],
                             "answer": ans, "rating": parse_rating(ans),

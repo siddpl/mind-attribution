@@ -36,6 +36,30 @@ def orthogonalize(mind_raw: np.ndarray, placebo_unit: np.ndarray) -> np.ndarray:
     return rest / np.linalg.norm(rest) * np.linalg.norm(mind_raw)
 
 
+def make_ablation_hook(unit):
+    """Return a hook that removes the component along `unit` (a unit vector) at every position:
+    x ← x − (x·u) u. This is directional ablation (Arditi et al. 2024)."""
+    def hook(resid, hook=None):
+        resid -= (resid @ unit)[..., None] * unit
+        return resid
+    return hook
+
+
+def ablation_hook_names(n_layers: int) -> list[str]:
+    """Where to ablate so the residual stream never carries the direction at any point a later
+    component reads it: the input of every block (resid_pre), the point between attention and
+    MLP (resid_mid), and the final output (last resid_post).
+
+    Arditi et al. ablate resid_pre + the attention and MLP outputs; that was written for
+    Gemma 1. Gemma 2 normalises each sublayer's output again before adding it to the residual
+    stream (post-attention / post-feedforward RMSNorm), and that norm's learned scale can put the
+    direction back, so we ablate the residual stream itself instead."""
+    names = []
+    for layer in range(n_layers):
+        names += [f"blocks.{layer}.hook_resid_pre", f"blocks.{layer}.hook_resid_mid"]
+    return names + [f"blocks.{n_layers - 1}.hook_resid_post"]
+
+
 def random_direction(like: np.ndarray, seed: int = 0) -> np.ndarray:
     """A random direction with the same length as `like` (the random-vector control)."""
     r = np.random.default_rng(seed).normal(size=like.shape)

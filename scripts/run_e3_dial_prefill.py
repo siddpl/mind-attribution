@@ -35,7 +35,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from lib.steering.steer import make_steering_hook  # noqa: E402
 from run_e3_steering import (  # noqa: E402
-    CHAT_DIRECTIONS, DIRECTIONS, RATING_INSTRUCTION, build_vectors, load_items)
+    CHAT_DIRECTIONS, DIRECTIONS, RATING_INSTRUCTION, REFUSAL, ablation_hooks, build_vectors,
+    load_items)
 
 PREFILL = "<answer>"
 
@@ -62,6 +63,10 @@ def parse_args(argv=None):
     p.add_argument("--mults", default="-2,-1,1,2")
     p.add_argument("--conditions", default="mind,placebo,ortho,random,selfvoice")
     p.add_argument("--extra", default="data/steering/extra_questions.csv")
+    p.add_argument("--ablate", default="none", choices=["none", "refusal", "random"],
+                   help="directional ablation at every layer/position (prefill part only; "
+                        "use with --skip-dial)")
+    p.add_argument("--refusal", default=REFUSAL, help="npz from run_e3_refusal.py")
     p.add_argument("--device", default="cuda")
     p.add_argument("--out-dir", default=Path("results/e3_steering"), type=Path)
     return p.parse_args(argv)
@@ -129,6 +134,7 @@ def main(argv=None) -> int:
     one = model.to_tokens("1", prepend_bos=False)
 
     # ---- 1. probe projections at the final prompt token ----
+    assert args.ablate == "none" or args.skip_dial, "--ablate only applies to the prefill part"
     if not args.skip_dial:
         t0 = time.time()
         dial_path = args.out_dir / f"dial{sfx}.csv"
@@ -151,24 +157,26 @@ def main(argv=None) -> int:
     runs = [("none", 0.0)] + [(c, m) for c in conds for m in mults]
     vecs = {c: torch.tensor(v, dtype=torch.bfloat16, device=args.device)
             for c, v in build_vectors(conds, args.layer, args.directions).items()}
+    abl = ablation_hooks(args.ablate, args.refusal, model.cfg.n_layers, args.device)
     pre_path = args.out_dir / f"prefill{sfx}_L{args.layer}.csv"
     t0 = time.time()
     with open(pre_path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["condition", "layer", "mult", "item_id", "set", "referent", "claim_id",
+        w.writerow(["ablate", "condition", "layer", "mult", "item_id", "set", "referent", "claim_id",
                     "expected", "digit_mass", *[f"p{r}" for r in range(11)]])
         for n, (cond, mult) in enumerate(runs):
             for it, toks in zip(items, prompts):
                 plen = toks.shape[1]
-                hooks = [] if cond == "none" else [(f"blocks.{args.layer}.hook_resid_post",
-                                                    make_steering_hook(vecs[cond], mult, plen))]
+                hooks = list(abl) + ([] if cond == "none" else [(
+                    f"blocks.{args.layer}.hook_resid_post",
+                    make_steering_hook(vecs[cond], mult, plen))])
                 x1 = torch.cat([toks, pre], dim=1)
                 x2 = torch.cat([x1, one], dim=1)
                 with torch.no_grad(), model.hooks(fwd_hooks=hooks):
                     p_first = torch.softmax(model(x1)[0, -1].float(), -1)[digit_ids].cpu().numpy()
                     p_zero = float(torch.softmax(model(x2)[0, -1].float(), -1)[zero_id])
                 p, e, mass = expected_rating(p_first, p_zero)
-                w.writerow([cond, args.layer, mult, it["item_id"], it["set"], it["referent"],
+                w.writerow([args.ablate, cond, args.layer, mult, it["item_id"], it["set"], it["referent"],
                             it["claim_id"], f"{e:.4f}", f"{mass:.4f}", *[f"{x:.5f}" for x in p]])
             f.flush()
             print(f"  prefill {n + 1}/{len(runs)} {cond} ×{mult:+g} ({time.time() - t0:.0f}s)")
