@@ -66,3 +66,12 @@ def test_vectors_have_matching_length():
     norms = {k: np.linalg.norm(x) for k, x in v.items()}
     assert all(np.isclose(n, norms["mind"]) for n in norms.values())
     assert v["mind"].shape == (2304,)
+
+
+def test_extra_accepts_several_files():
+    from run_e3_steering import load_items
+    one = load_items("all", 0, "data/steering/extra_questions.csv")
+    both = load_items("all", 0, "data/steering/extra_questions.csv,data/steering/control_questions.csv")
+    ctrl = [i for i in both if i["set"].startswith("F_")]
+    assert len(both) == len(one) + len(ctrl) and len(ctrl) == 51
+    assert {i["set"] for i in ctrl} == {"F_placebo_other", "F_placebo_self", "F_anchor_low", "F_anchor_high"}

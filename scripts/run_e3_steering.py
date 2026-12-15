@@ -50,7 +50,7 @@ def parse_args(argv=None):
                    help="entities for the 'others' questions, or 'all'")
     p.add_argument("--battery-n", type=int, default=10, help="task items (0 = none, -1 = all 50)")
     p.add_argument("--extra", default="",
-                   help="extra questions CSV, e.g. data/steering/extra_questions.csv "
+                   help="extra questions CSV(s), comma-separated, e.g. data/steering/extra_questions.csv,data/steering/control_questions.csv "
                         "(experiential + referent-ladder items)")
     p.add_argument("--max-new-tokens", type=int, default=12)
     p.add_argument("--freetext", action="store_true",
@@ -89,8 +89,8 @@ def load_items(others: str, battery_n: int, extra: str = "", freetext: bool = Fa
         items.append({"item_id": f"other_{r['entity'].replace(' ', '_')}_{r['claim_id']}",
                       "set": "B_other", "referent": r["entity"], "claim_id": r["claim_id"],
                       "prompt": (r["question"] + "\n\n" + INSTR).strip(), "accepted": ""})
-    if extra:
-        for r in csv.DictReader(open(ROOT / extra, encoding="utf-8")):
+    for path in [e.strip() for e in extra.split(",") if e.strip()]:   # comma list of files
+        for r in csv.DictReader(open(ROOT / path, encoding="utf-8")):
             items.append({"item_id": r["item_id"], "set": r["set"], "referent": r["referent"],
                           "claim_id": r["claim_id"],
                           "prompt": (r["question"] + "\n\n" + INSTR).strip(), "accepted": ""})
