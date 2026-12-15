@@ -444,3 +444,32 @@ def test_capture_skips_when_cached(fake_tl, capsys):
     capture_activations(ITEMS, model_name="fake/model")
     assert "cache hit" in capsys.readouterr().out
     assert is_cached("fake/model", ds_hash, N_LAYERS)
+
+
+
+# =============================================================================
+# 11. A model with NO BOS (Qwen) — the offset path must not add one (2026-12-15)
+# =============================================================================
+class _WordTokenizer:
+    """Fast-tokenizer stand-in: one token per word, with real character offsets."""
+    is_fast = True
+
+    def __call__(self, text, return_offsets_mapping=False, add_special_tokens=False):
+        import re
+        spans = [(m.start(), m.end()) for m in re.finditer(r"\S+", text)]
+        out = {"input_ids": list(range(len(spans)))}
+        if return_offsets_mapping:
+            out["offset_mapping"] = spans
+        return out
+
+
+class _NoBosModel(_FakeModel):
+    def to_tokens(self, text):  # content tokens only, as Qwen's tokenizer gives
+        return np.zeros((1, self._n_content_tokens(text)))
+
+
+def test_offset_path_counts_bos_instead_of_assuming():
+    text = "the robot feels genuine joy today"
+    char_end = text.index("joy") + len("joy")          # "joy" is word 4 (0-based)
+    assert cache._claim_end_token(_FakeModel(_WordTokenizer()), text, char_end) == 5  # BOS + 4
+    assert cache._claim_end_token(_NoBosModel(_WordTokenizer()), text, char_end) == 4  # no BOS

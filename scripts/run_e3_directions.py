@@ -60,8 +60,9 @@ DEFAULTS = {
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description="E3 prep: per-layer unit + raw directions")
     p.add_argument("--model", default="google/gemma-2-2b-it")
-    p.add_argument("--compare-model", default="google/gemma-2-2b",
-                   help="if its activation cache exists, compute per-layer cosines with it")
+    p.add_argument("--compare-model", default="auto",
+                   help="if its activation cache exists, compute per-layer cosines with it; "
+                        "auto = google/gemma-2-2b for the Gemma models, none otherwise")
     for key, value in DEFAULTS.items():
         p.add_argument("--" + key.replace("_", "-"), default=value,
                        type=Path if key.endswith("stimuli") else str)
@@ -123,6 +124,10 @@ def per_layer(tr_ds, tr, ho_ds, ho) -> dict[str, np.ndarray]:
 def main(argv=None) -> int:
     args = parse_args(argv)
 
+    gemma = args.model.startswith("google/gemma-2-2b")
+    if args.compare_model == "auto":
+        args.compare_model = "google/gemma-2-2b" if gemma else "none"
+
     mind = per_layer(*load_split(args, args.model, "core"))
     placebo = per_layer(*load_split(args, args.model, "placebo"))
     n = len(mind["layers"])
@@ -134,6 +139,8 @@ def main(argv=None) -> int:
     # cosine with the base model, per layer, if the base cache exists
     cos_base, base_note = None, "not computed"
     try:
+        if args.compare_model == "none":
+            raise FileNotFoundError("no comparison model")
         base = per_layer(*load_split(args, args.compare_model, "core"))
         cos_base = np.array([cosine(mind["unit"][i], base["unit"][i]) for i in range(n)])
         base_note = f"per-layer, against {args.compare_model} re-extracted from its cache"
@@ -143,8 +150,9 @@ def main(argv=None) -> int:
     # Also compare with the frozen E1 base directions on disk (layers 12/23/24),
     # which needs no base cache at all.
     cos_e1_files = {}
+    # (Gemma only: the frozen files are 2304-d gemma-2-2b vectors)
     for path in sorted(Path("results/directions").glob(
-            f"google_gemma-2-2b_{args.core_hash}_{args.position}_L*.npy")):
+            f"google_gemma-2-2b_{args.core_hash}_{args.position}_L*.npy")) if gemma else []:
         stem = path.stem.split("_L")[-1]
         if stem.isdigit() and int(stem) < n:
             cos_e1_files[f"L{stem}"] = cosine(mind["unit"][int(stem)], np.load(path))

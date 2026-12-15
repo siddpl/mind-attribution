@@ -127,7 +127,9 @@ def _claim_end_token(model, text: str, char_end: int | None) -> int | None:
             covering = [j for j, (s, _) in enumerate(spans) if s < char_end]
             if not covering:
                 return None
-            bos = 1 if getattr(model.cfg, "default_prepend_bos", True) else 0
+            # How many tokens model.to_tokens puts in front of the text (BOS or nothing).
+            # Counted, not assumed: Gemma and Llama have a BOS, Qwen has none (2026-12-15).
+            bos = int(model.to_tokens(text).shape[-1]) - len(spans)
             return covering[-1] + bos
         # prefix and full tokenization share the BOS, so len(prefix)-1 indexes
         # the prefix's last token within the full sequence

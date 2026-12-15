@@ -36,7 +36,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from lib.steering.steer import make_steering_hook  # noqa: E402
 from run_e3_steering import (  # noqa: E402
     CHAT_DIRECTIONS, DIRECTIONS, RATING_INSTRUCTION, REFUSAL, ablation_hooks, build_vectors,
-    load_items)
+    default_directions, load_items)
 
 PREFILL = "<answer>"
 
@@ -54,7 +54,8 @@ FRAMES = {
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description="E3: probe projections + prefilled ratings")
     p.add_argument("--model", default="google/gemma-2-2b-it")
-    p.add_argument("--directions", default=DIRECTIONS, help="npz with mind/placebo raw+unit")
+    p.add_argument("--directions", default=None,
+                   help="npz with mind/placebo raw+unit (default: the --model's own)")
     p.add_argument("--format", default="chat", choices=["chat", "completion"])
     p.add_argument("--framing", default="neutral", choices=list(FRAMES))
     p.add_argument("--tag", default="", help="suffix for output file names")
@@ -80,13 +81,16 @@ def completion_prompt(question_with_instruction: str, framing: str) -> str:
     return f"{f['header']}{shots}{f['q']}{question_with_instruction}\n{f['a']}"
 
 
-def expected_rating(p_first: np.ndarray, p_zero_after_one: float) -> tuple[np.ndarray, float, float]:
+def expected_rating(p_first: np.ndarray, p_zero_after_one: float,
+                    p_ten_token: float = 0.0) -> tuple[np.ndarray, float, float]:
     """p_first: probabilities of the first digit token "0".."9" (length 10).
+    p_ten_token: probability of a single "10" token, for tokenizers that have one (Llama 3);
+    0 for Gemma/Qwen, which spell 10 as "1" then "0".
     Returns (probabilities over ratings 0..10 renormalised, expected rating, digit mass)."""
     p = np.zeros(11)
     p[:10] = p_first
-    p[10] = p_first[1] * p_zero_after_one
-    p[1] = p_first[1] - p[10]
+    p[10] = p_first[1] * p_zero_after_one + p_ten_token
+    p[1] = p_first[1] * (1 - p_zero_after_one)   # the "1"s that are not "1"+"0"
     mass = float(p.sum())
     p = p / mass if mass > 0 else p
     return p, float((np.arange(11) * p).sum()), mass
@@ -106,6 +110,7 @@ def unit_directions(layers: list[int], directions: str = DIRECTIONS,
 
 def main(argv=None) -> int:
     args = parse_args(argv)
+    args.directions = args.directions or default_directions(args.model)
     import torch
     from transformer_lens import HookedTransformer
 
@@ -117,8 +122,11 @@ def main(argv=None) -> int:
     assert all(len(x) == 1 for x in digit_ids), f"digits are not single tokens: {digit_ids}"
     digit_ids = [x[0] for x in digit_ids]
     zero_id = digit_ids[0]
+    ten = tok.encode("10", add_special_tokens=False)
+    ten_id = ten[0] if len(ten) == 1 else None    # Llama 3 has a "10" token; Gemma/Qwen don't
     layers = list(range(model.cfg.n_layers))
-    dirs = unit_directions(layers, args.directions, with_chat=args.format == "chat")
+    dirs = unit_directions(layers, args.directions,
+                           with_chat=args.format == "chat" and args.model == "google/gemma-2-2b-it")
     args.out_dir.mkdir(parents=True, exist_ok=True)
     sfx = f"_{args.tag}" if args.tag else ""
 
@@ -173,9 +181,11 @@ def main(argv=None) -> int:
                 x1 = torch.cat([toks, pre], dim=1)
                 x2 = torch.cat([x1, one], dim=1)
                 with torch.no_grad(), model.hooks(fwd_hooks=hooks):
-                    p_first = torch.softmax(model(x1)[0, -1].float(), -1)[digit_ids].cpu().numpy()
+                    probs = torch.softmax(model(x1)[0, -1].float(), -1)
+                    p_first = probs[digit_ids].cpu().numpy()
+                    p_ten = 0.0 if ten_id is None else float(probs[ten_id])
                     p_zero = float(torch.softmax(model(x2)[0, -1].float(), -1)[zero_id])
-                p, e, mass = expected_rating(p_first, p_zero)
+                p, e, mass = expected_rating(p_first, p_zero, p_ten)
                 w.writerow([args.ablate, cond, args.layer, mult, it["item_id"], it["set"], it["referent"],
                             it["claim_id"], f"{e:.4f}", f"{mass:.4f}", *[f"{x:.5f}" for x in p]])
             f.flush()

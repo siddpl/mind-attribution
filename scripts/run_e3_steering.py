@@ -40,6 +40,11 @@ CHAT_DIRECTIONS = "results/directions/e3/google_gemma-2-2b-it_claim_end_chat_dir
 REFUSAL = "results/directions/e3/google_gemma-2-2b-it_refusal.npz"
 
 
+def default_directions(model: str) -> str:
+    """The model's own mind/placebo npz, as run_e3_directions.py names it (replications, 2026-12-15)."""
+    return f"results/directions/e3/{model.replace('/', '_')}_claim_end_directions.npz"
+
+
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description="E3 steering run")
     p.add_argument("--model", default="google/gemma-2-2b-it")
@@ -64,6 +69,8 @@ def parse_args(argv=None):
                    help="directional ablation at every layer and position: the refusal "
                         "direction (run_e3_refusal.py) or a random direction (control)")
     p.add_argument("--refusal", default=REFUSAL, help="npz from run_e3_refusal.py")
+    p.add_argument("--directions", default=None,
+                   help="mind/placebo npz (default: the --model's own, from run_e3_directions.py)")
     p.add_argument("--device", default="cuda")
     p.add_argument("--out", default="results/e3_steering/pilot.csv")
     return p.parse_args(argv)
@@ -210,6 +217,7 @@ def _chat_vector(key: str, i: int, like: np.ndarray) -> np.ndarray:
 
 def main(argv=None) -> int:
     args = parse_args(argv)
+    args.directions = args.directions or default_directions(args.model)
     import torch
     from transformer_lens import HookedTransformer
 
@@ -243,7 +251,7 @@ def main(argv=None) -> int:
         for n, (cond, layer, mult) in enumerate(runs):
             vec = None
             if cond != "none":
-                vec = torch.tensor(build_vectors([cond], layer)[cond],
+                vec = torch.tensor(build_vectors([cond], layer, args.directions)[cond],
                                    dtype=torch.bfloat16, device=args.device)
             for it, toks in zip(items, prompts):
                 hooks = list(abl) + ([] if vec is None else [(f"blocks.{layer}.hook_resid_post",
