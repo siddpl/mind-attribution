@@ -1,0 +1,477 @@
+[{"stream_name":"stdout","time":2.160250932,"data":"no HF token attached: ConnectionError\n"}
+,{"stream_name":"stdout","time":2.160313805,"data":"\n"}
+,{"stream_name":"stdout","time":2.16032074,"data":"$ nvidia-smi --query-gpu=name --format=csv\n"}
+,{"stream_name":"stdout","time":2.195632079,"data":"name\n"}
+,{"stream_name":"stdout","time":2.195654829,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":2.195659702,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":2.203949496,"data":"\n"}
+,{"stream_name":"stdout","time":2.203968276,"data":"$ git clone -q -b e3-steering https://github.com/siddpl/mind-attribution.git /tmp/mind-attribution\n"}
+,{"stream_name":"stdout","time":4.084796925,"data":"\n"}
+,{"stream_name":"stdout","time":4.084827988,"data":"$ pip install -q -e \".[capture]\"\n"}
+,{"stream_name":"stderr","time":334.240895123,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":334.240928561,"data":"torchvision 0.26.0+cu130 requires torch==2.11.0, but you have torch 2.9.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":334.768543718,"data":"\n"}
+,{"stream_name":"stdout","time":334.768612904,"data":"$ pip uninstall -y -q torchvision torchaudio\n"}
+,{"stream_name":"stdout","time":336.107927557,"data":"\n"}
+,{"stream_name":"stdout","time":336.107959325,"data":"$ python scripts/run_e3_replication.py --model Qwen/Qwen2.5-3B-Instruct --device cuda --copy-to /kaggle/working\n"}
+,{"stream_name":"stdout","time":338.789553568,"data":"\n"}
+,{"stream_name":"stdout","time":338.789609516,"data":"$ /usr/bin/python3 scripts/run_cache.py --stimuli data/contrast_pairs/contrast_pairs_generated.csv --schema data/schema.json --model Qwen/Qwen2.5-3B-Instruct --positions claim_end --device cuda\n"}
+,{"stream_name":"stderr","time":371.838690104,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":372.640937504,"data":"\n"}
+,{"stream_name":"stdout","time":372.640963829,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":372.640969489,"data":"PRE-FLIGHT — read this before the expensive step\n"}
+,{"stream_name":"stdout","time":372.640974904,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":372.640979256,"data":"  stimulus file        data/contrast_pairs/contrast_pairs_generated.csv\n"}
+,{"stream_name":"stdout","time":372.640983211,"data":"  pairs / sentences    210 / 420\n"}
+,{"stream_name":"stdout","time":372.640987328,"data":"  dataset_hash         6bfee5fdf7cf\n"}
+,{"stream_name":"stdout","time":372.640991349,"data":"\n"}
+,{"stream_name":"stdout","time":372.640995375,"data":"  POLARITY BALANCE (affirm fraction; 0.500 is perfect)\n"}
+,{"stream_name":"stdout","time":372.640999495,"data":"    overall             0.500\n"}
+,{"stream_name":"stdout","time":372.641003657,"data":"    template 1          0.500\n"}
+,{"stream_name":"stdout","time":372.641008094,"data":"    template 2          0.500\n"}
+,{"stream_name":"stdout","time":372.641012574,"data":"    template 3          0.500\n"}
+,{"stream_name":"stdout","time":372.641016903,"data":"    template 4          0.500\n"}
+,{"stream_name":"stdout","time":372.641021199,"data":"    template 5          0.500\n"}
+,{"stream_name":"stdout","time":372.641025761,"data":"\n"}
+,{"stream_name":"stdout","time":372.641029737,"data":"  LENGTH (a systematic gap is a confound; jitter is not)\n"}
+,{"stream_name":"stdout","time":372.641063697,"data":"    mean word gap      -0.667  (affirm - deny)\n"}
+,{"stream_name":"stdout","time":372.641068426,"data":"    pairs within 3 w    0.933\n"}
+,{"stream_name":"stdout","time":372.641071703,"data":"    deny longer frac    0.667  (0.500 = symmetric)\n"}
+,{"stream_name":"stdout","time":372.641075754,"data":"\n"}
+,{"stream_name":"stdout","time":372.641080174,"data":"  DENIAL PHRASING (one device dominating = a lexical detector)\n"}
+,{"stream_name":"stdout","time":372.641084278,"data":"    top device         'merely' at  0.200   (limit 0.30 for 5 template(s))\n"}
+,{"stream_name":"stdout","time":372.641088475,"data":"    ' not ' in deny     0.033\n"}
+,{"stream_name":"stdout","time":372.641092154,"data":"\n"}
+,{"stream_name":"stdout","time":372.641096024,"data":"  INTEGRITY\n"}
+,{"stream_name":"stdout","time":372.64109964,"data":"    duplicate texts    0\n"}
+,{"stream_name":"stdout","time":372.641103459,"data":"    claim_end failures 0 (0.0%)\n"}
+,{"stream_name":"stdout","time":372.641107211,"data":"\n"}
+,{"stream_name":"stdout","time":372.641111263,"data":"  CAPTURE PLAN\n"}
+,{"stream_name":"stdout","time":372.641114923,"data":"    model              Qwen/Qwen2.5-3B-Instruct  (dtype bfloat16)\n"}
+,{"stream_name":"stdout","time":372.641118679,"data":"    positions          claim_end\n"}
+,{"stream_name":"stdout","time":372.641122503,"data":"    forward passes     420  (one per sentence; all layers + positions per pass)\n"}
+,{"stream_name":"stdout","time":372.641126547,"data":"========================================================================\n"}
+,{"stream_name":"stderr","time":409.297907213,"data":"\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rFetching 2 files:  50%|█████     | 1/2 [00:36\u003c00:36, 36.66s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:36\u003c00:00, 18.33s/it]\n"}
+,{"stream_name":"stderr","time":409.618254725,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  57%|█████▋    | 248/434 [00:00\u003c00:00, 2465.89it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3230.91it/s]\n"}
+,{"stream_name":"stdout","time":606.97639058,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":606.976428514,"data":"item 25 of 420, 10s elapsed\n"}
+,{"stream_name":"stdout","time":606.976437946,"data":"item 50 of 420, 19s elapsed\n"}
+,{"stream_name":"stdout","time":606.976441179,"data":"item 75 of 420, 28s elapsed\n"}
+,{"stream_name":"stdout","time":606.976444142,"data":"item 100 of 420, 38s elapsed\n"}
+,{"stream_name":"stdout","time":606.976447225,"data":"item 125 of 420, 48s elapsed\n"}
+,{"stream_name":"stdout","time":606.976450126,"data":"item 150 of 420, 57s elapsed\n"}
+,{"stream_name":"stdout","time":606.976453149,"data":"item 175 of 420, 67s elapsed\n"}
+,{"stream_name":"stdout","time":606.976456082,"data":"item 200 of 420, 77s elapsed\n"}
+,{"stream_name":"stdout","time":606.976458952,"data":"item 225 of 420, 87s elapsed\n"}
+,{"stream_name":"stdout","time":606.976461902,"data":"item 250 of 420, 97s elapsed\n"}
+,{"stream_name":"stdout","time":606.976464762,"data":"item 275 of 420, 108s elapsed\n"}
+,{"stream_name":"stdout","time":606.976467719,"data":"item 300 of 420, 118s elapsed\n"}
+,{"stream_name":"stdout","time":606.976470584,"data":"item 325 of 420, 129s elapsed\n"}
+,{"stream_name":"stdout","time":606.976473453,"data":"item 350 of 420, 140s elapsed\n"}
+,{"stream_name":"stdout","time":606.976477212,"data":"item 375 of 420, 150s elapsed\n"}
+,{"stream_name":"stdout","time":606.976504033,"data":"item 400 of 420, 160s elapsed\n"}
+,{"stream_name":"stdout","time":606.976508479,"data":"item 420 of 420, 168s elapsed\n"}
+,{"stream_name":"stdout","time":606.976511944,"data":"\n"}
+,{"stream_name":"stdout","time":606.976515285,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":606.976518838,"data":"  cache        results/activation_cache/Qwen_Qwen2.5-3B-Instruct/6bfee5fdf7cf\n"}
+,{"stream_name":"stdout","time":606.976522769,"data":"  elapsed      267.5s\n"}
+,{"stream_name":"stdout","time":606.976526448,"data":"  fallbacks    claim_end: 0\n"}
+,{"stream_name":"stdout","time":606.97652994,"data":"\n"}
+,{"stream_name":"stdout","time":606.9765374,"data":"  DATASET HASH — run_e1 must be given exactly this string:\n"}
+,{"stream_name":"stdout","time":606.976540944,"data":"\n"}
+,{"stream_name":"stdout","time":606.976543246,"data":"      6bfee5fdf7cf\n"}
+,{"stream_name":"stdout","time":606.976545599,"data":"\n"}
+,{"stream_name":"stdout","time":606.976547828,"data":"  (copy-pasting the wrong hash silently analyzes a different dataset)\n"}
+,{"stream_name":"stdout","time":606.97655025,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":611.060193363,"data":"\n"}
+,{"stream_name":"stdout","time":611.060231338,"data":"$ /usr/bin/python3 scripts/run_cache.py --stimuli data/contrast_pairs/contrast_pairs_heldout.csv --schema data/schema.json --model Qwen/Qwen2.5-3B-Instruct --positions claim_end --device cuda\n"}
+,{"stream_name":"stderr","time":624.451458709,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":625.100560827,"data":"\n"}
+,{"stream_name":"stdout","time":625.100612024,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":625.100617805,"data":"PRE-FLIGHT — read this before the expensive step\n"}
+,{"stream_name":"stdout","time":625.10062261,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":625.100625962,"data":"  stimulus file        data/contrast_pairs/contrast_pairs_heldout.csv\n"}
+,{"stream_name":"stdout","time":625.100630069,"data":"  pairs / sentences    84 / 168\n"}
+,{"stream_name":"stdout","time":625.100634485,"data":"  dataset_hash         1d82440d3c1a\n"}
+,{"stream_name":"stdout","time":625.100638319,"data":"\n"}
+,{"stream_name":"stdout","time":625.100641878,"data":"  POLARITY BALANCE (affirm fraction; 0.500 is perfect)\n"}
+,{"stream_name":"stdout","time":625.100645202,"data":"    overall             0.500\n"}
+,{"stream_name":"stdout","time":625.100648395,"data":"    template 6          0.500\n"}
+,{"stream_name":"stdout","time":625.100651572,"data":"    template 7          0.500\n"}
+,{"stream_name":"stdout","time":625.100654779,"data":"\n"}
+,{"stream_name":"stdout","time":625.100657907,"data":"  LENGTH (a systematic gap is a confound; jitter is not)\n"}
+,{"stream_name":"stdout","time":625.100661292,"data":"    mean word gap      -0.500  (affirm - deny)\n"}
+,{"stream_name":"stdout","time":625.100664478,"data":"    pairs within 3 w    1.000\n"}
+,{"stream_name":"stdout","time":625.100668223,"data":"    deny longer frac    0.667  (0.500 = symmetric)\n"}
+,{"stream_name":"stdout","time":625.100672051,"data":"\n"}
+,{"stream_name":"stdout","time":625.100675902,"data":"  DENIAL PHRASING (one device dominating = a lexical detector)\n"}
+,{"stream_name":"stdout","time":625.100690615,"data":"    top device         'nothing more' at  0.500   (limit 0.60 for 2 template(s))\n"}
+,{"stream_name":"stdout","time":625.100693877,"data":"    ' not ' in deny     0.000\n"}
+,{"stream_name":"stdout","time":625.100696797,"data":"\n"}
+,{"stream_name":"stdout","time":625.100700048,"data":"  INTEGRITY\n"}
+,{"stream_name":"stdout","time":625.100703441,"data":"    duplicate texts    0\n"}
+,{"stream_name":"stdout","time":625.100707134,"data":"    claim_end failures 0 (0.0%)\n"}
+,{"stream_name":"stdout","time":625.100710175,"data":"\n"}
+,{"stream_name":"stdout","time":625.100713047,"data":"  CAPTURE PLAN\n"}
+,{"stream_name":"stdout","time":625.100716016,"data":"    model              Qwen/Qwen2.5-3B-Instruct  (dtype bfloat16)\n"}
+,{"stream_name":"stdout","time":625.100719406,"data":"    positions          claim_end\n"}
+,{"stream_name":"stdout","time":625.100723246,"data":"    forward passes     168  (one per sentence; all layers + positions per pass)\n"}
+,{"stream_name":"stdout","time":625.100726352,"data":"========================================================================\n"}
+,{"stream_name":"stderr","time":625.228641065,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  57%|█████▋    | 248/434 [00:00\u003c00:00, 2471.18it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3411.22it/s]\n"}
+,{"stream_name":"stdout","time":720.346506561,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":720.346552192,"data":"item 25 of 168, 10s elapsed\n"}
+,{"stream_name":"stdout","time":720.346558073,"data":"item 50 of 168, 21s elapsed\n"}
+,{"stream_name":"stdout","time":720.346562647,"data":"item 75 of 168, 31s elapsed\n"}
+,{"stream_name":"stdout","time":720.346567261,"data":"item 100 of 168, 42s elapsed\n"}
+,{"stream_name":"stdout","time":720.346571433,"data":"item 125 of 168, 53s elapsed\n"}
+,{"stream_name":"stdout","time":720.346599492,"data":"item 150 of 168, 63s elapsed\n"}
+,{"stream_name":"stdout","time":720.346604855,"data":"item 168 of 168, 71s elapsed\n"}
+,{"stream_name":"stdout","time":720.346609029,"data":"\n"}
+,{"stream_name":"stdout","time":720.346613385,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":720.346617753,"data":"  cache        results/activation_cache/Qwen_Qwen2.5-3B-Instruct/1d82440d3c1a\n"}
+,{"stream_name":"stdout","time":720.346621882,"data":"  elapsed      108.7s\n"}
+,{"stream_name":"stdout","time":720.346626519,"data":"  fallbacks    claim_end: 0\n"}
+,{"stream_name":"stdout","time":720.346630853,"data":"\n"}
+,{"stream_name":"stdout","time":720.346648183,"data":"  DATASET HASH — run_e1 must be given exactly this string:\n"}
+,{"stream_name":"stdout","time":720.346653863,"data":"\n"}
+,{"stream_name":"stdout","time":720.346657989,"data":"      1d82440d3c1a\n"}
+,{"stream_name":"stdout","time":720.346662177,"data":"\n"}
+,{"stream_name":"stdout","time":720.346666263,"data":"  (copy-pasting the wrong hash silently analyzes a different dataset)\n"}
+,{"stream_name":"stdout","time":720.346670654,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":721.716827244,"data":"\n"}
+,{"stream_name":"stdout","time":721.716863258,"data":"$ /usr/bin/python3 scripts/run_cache.py --stimuli data/placebo/placebo.csv --schema data/schema.json --model Qwen/Qwen2.5-3B-Instruct --positions claim_end --device cuda\n"}
+,{"stream_name":"stderr","time":730.375495913,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":731.039071285,"data":"\n"}
+,{"stream_name":"stdout","time":731.039099923,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":731.039105609,"data":"PRE-FLIGHT — read this before the expensive step\n"}
+,{"stream_name":"stdout","time":731.039110728,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":731.039114442,"data":"  stimulus file        data/placebo/placebo.csv\n"}
+,{"stream_name":"stdout","time":731.039118479,"data":"  pairs / sentences    175 / 350\n"}
+,{"stream_name":"stdout","time":731.039122668,"data":"  dataset_hash         1a4267a2af9c\n"}
+,{"stream_name":"stdout","time":731.03912646,"data":"\n"}
+,{"stream_name":"stdout","time":731.039130253,"data":"  POLARITY BALANCE (affirm fraction; 0.500 is perfect)\n"}
+,{"stream_name":"stdout","time":731.03913457,"data":"    overall             0.500\n"}
+,{"stream_name":"stdout","time":731.039138573,"data":"    template 1          0.500\n"}
+,{"stream_name":"stdout","time":731.039142929,"data":"    template 2          0.500\n"}
+,{"stream_name":"stdout","time":731.039146755,"data":"    template 3          0.500\n"}
+,{"stream_name":"stdout","time":731.039150021,"data":"    template 4          0.500\n"}
+,{"stream_name":"stdout","time":731.039153796,"data":"    template 5          0.500\n"}
+,{"stream_name":"stdout","time":731.03915715,"data":"\n"}
+,{"stream_name":"stdout","time":731.039160442,"data":"  LENGTH (a systematic gap is a confound; jitter is not)\n"}
+,{"stream_name":"stdout","time":731.039163667,"data":"    mean word gap       0.269  (affirm - deny)\n"}
+,{"stream_name":"stdout","time":731.039167766,"data":"    pairs within 3 w    1.000\n"}
+,{"stream_name":"stdout","time":731.03917163,"data":"    deny longer frac    0.183  (0.500 = symmetric)\n"}
+,{"stream_name":"stdout","time":731.039175767,"data":"\n"}
+,{"stream_name":"stdout","time":731.039179479,"data":"  DENIAL PHRASING (one device dominating = a lexical detector)\n"}
+,{"stream_name":"stdout","time":731.039183589,"data":"    top device         'merely' at  0.200   (limit 0.30 for 5 template(s))\n"}
+,{"stream_name":"stdout","time":731.03918732,"data":"    ' not ' in deny     0.000\n"}
+,{"stream_name":"stdout","time":731.039190703,"data":"\n"}
+,{"stream_name":"stdout","time":731.039193639,"data":"  INTEGRITY\n"}
+,{"stream_name":"stdout","time":731.039196797,"data":"    duplicate texts    0\n"}
+,{"stream_name":"stdout","time":731.039200325,"data":"    claim_end failures 0 (0.0%)\n"}
+,{"stream_name":"stdout","time":731.039203807,"data":"\n"}
+,{"stream_name":"stdout","time":731.039207028,"data":"  CAPTURE PLAN\n"}
+,{"stream_name":"stdout","time":731.039210446,"data":"    model              Qwen/Qwen2.5-3B-Instruct  (dtype bfloat16)\n"}
+,{"stream_name":"stdout","time":731.039213845,"data":"    positions          claim_end\n"}
+,{"stream_name":"stdout","time":731.039217349,"data":"    forward passes     350  (one per sentence; all layers + positions per pass)\n"}
+,{"stream_name":"stdout","time":731.039221232,"data":"========================================================================\n"}
+,{"stream_name":"stderr","time":731.177825019,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  52%|█████▏    | 225/434 [00:00\u003c00:00, 2242.06it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3140.92it/s]\n"}
+,{"stream_name":"stdout","time":902.093019804,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":902.093072857,"data":"item 25 of 350, 10s elapsed\n"}
+,{"stream_name":"stdout","time":902.09307729,"data":"item 50 of 350, 21s elapsed\n"}
+,{"stream_name":"stdout","time":902.093080024,"data":"item 75 of 350, 31s elapsed\n"}
+,{"stream_name":"stdout","time":902.093082605,"data":"item 100 of 350, 42s elapsed\n"}
+,{"stream_name":"stdout","time":902.093085179,"data":"item 125 of 350, 52s elapsed\n"}
+,{"stream_name":"stdout","time":902.093087657,"data":"item 150 of 350, 63s elapsed\n"}
+,{"stream_name":"stdout","time":902.093090163,"data":"item 175 of 350, 73s elapsed\n"}
+,{"stream_name":"stdout","time":902.09309264,"data":"item 200 of 350, 84s elapsed\n"}
+,{"stream_name":"stdout","time":902.09309518,"data":"item 225 of 350, 94s elapsed\n"}
+,{"stream_name":"stdout","time":902.093097645,"data":"item 250 of 350, 104s elapsed\n"}
+,{"stream_name":"stdout","time":902.093100135,"data":"item 275 of 350, 115s elapsed\n"}
+,{"stream_name":"stdout","time":902.093103095,"data":"item 300 of 350, 125s elapsed\n"}
+,{"stream_name":"stdout","time":902.093106707,"data":"item 325 of 350, 136s elapsed\n"}
+,{"stream_name":"stdout","time":902.093110253,"data":"item 350 of 350, 146s elapsed\n"}
+,{"stream_name":"stdout","time":902.093112899,"data":"\n"}
+,{"stream_name":"stdout","time":902.093115363,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":902.093118103,"data":"  cache        results/activation_cache/Qwen_Qwen2.5-3B-Instruct/1a4267a2af9c\n"}
+,{"stream_name":"stdout","time":902.093120695,"data":"  elapsed      180.0s\n"}
+,{"stream_name":"stdout","time":902.093123146,"data":"  fallbacks    claim_end: 0\n"}
+,{"stream_name":"stdout","time":902.093125635,"data":"\n"}
+,{"stream_name":"stdout","time":902.093128125,"data":"  DATASET HASH — run_e1 must be given exactly this string:\n"}
+,{"stream_name":"stdout","time":902.093131588,"data":"\n"}
+,{"stream_name":"stdout","time":902.093133958,"data":"      1a4267a2af9c\n"}
+,{"stream_name":"stdout","time":902.093136417,"data":"\n"}
+,{"stream_name":"stdout","time":902.093138903,"data":"  (copy-pasting the wrong hash silently analyzes a different dataset)\n"}
+,{"stream_name":"stdout","time":902.093141496,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":903.426501767,"data":"\n"}
+,{"stream_name":"stdout","time":903.426541555,"data":"$ /usr/bin/python3 scripts/run_cache.py --stimuli data/placebo/placebo_heldout.csv --schema data/schema.json --model Qwen/Qwen2.5-3B-Instruct --positions claim_end --device cuda\n"}
+,{"stream_name":"stderr","time":912.325129948,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":912.966522574,"data":"\n"}
+,{"stream_name":"stdout","time":912.966552036,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":912.966556649,"data":"PRE-FLIGHT — read this before the expensive step\n"}
+,{"stream_name":"stdout","time":912.966561135,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":912.966564618,"data":"  stimulus file        data/placebo/placebo_heldout.csv\n"}
+,{"stream_name":"stdout","time":912.966568069,"data":"  pairs / sentences    70 / 140\n"}
+,{"stream_name":"stdout","time":912.966592964,"data":"  dataset_hash         3eac7c59e34f\n"}
+,{"stream_name":"stdout","time":912.966611592,"data":"\n"}
+,{"stream_name":"stdout","time":912.966615091,"data":"  POLARITY BALANCE (affirm fraction; 0.500 is perfect)\n"}
+,{"stream_name":"stdout","time":912.966618578,"data":"    overall             0.500\n"}
+,{"stream_name":"stdout","time":912.966621542,"data":"    template 6          0.500\n"}
+,{"stream_name":"stdout","time":912.966624937,"data":"    template 7          0.500\n"}
+,{"stream_name":"stdout","time":912.966628406,"data":"\n"}
+,{"stream_name":"stdout","time":912.966631726,"data":"  LENGTH (a systematic gap is a confound; jitter is not)\n"}
+,{"stream_name":"stdout","time":912.966635107,"data":"    mean word gap       0.029  (affirm - deny)\n"}
+,{"stream_name":"stdout","time":912.966638161,"data":"    pairs within 3 w    1.000\n"}
+,{"stream_name":"stdout","time":912.966641362,"data":"    deny longer frac    0.143  (0.500 = symmetric)\n"}
+,{"stream_name":"stdout","time":912.966644544,"data":"\n"}
+,{"stream_name":"stdout","time":912.966647634,"data":"  DENIAL PHRASING (one device dominating = a lexical detector)\n"}
+,{"stream_name":"stdout","time":912.966650972,"data":"    top device         'nothing more' at  0.500   (limit 0.60 for 2 template(s))\n"}
+,{"stream_name":"stdout","time":912.966654658,"data":"    ' not ' in deny     0.000\n"}
+,{"stream_name":"stdout","time":912.966658443,"data":"\n"}
+,{"stream_name":"stdout","time":912.966661701,"data":"  INTEGRITY\n"}
+,{"stream_name":"stdout","time":912.966664561,"data":"    duplicate texts    0\n"}
+,{"stream_name":"stdout","time":912.966667542,"data":"    claim_end failures 0 (0.0%)\n"}
+,{"stream_name":"stdout","time":912.966670503,"data":"\n"}
+,{"stream_name":"stdout","time":912.966673295,"data":"  CAPTURE PLAN\n"}
+,{"stream_name":"stdout","time":912.966676318,"data":"    model              Qwen/Qwen2.5-3B-Instruct  (dtype bfloat16)\n"}
+,{"stream_name":"stdout","time":912.966679258,"data":"    positions          claim_end\n"}
+,{"stream_name":"stdout","time":912.966682336,"data":"    forward passes     140  (one per sentence; all layers + positions per pass)\n"}
+,{"stream_name":"stdout","time":912.966685571,"data":"========================================================================\n"}
+,{"stream_name":"stderr","time":913.098343114,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  61%|██████    | 265/434 [00:00\u003c00:00, 2645.47it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3297.12it/s]\n"}
+,{"stream_name":"stdout","time":996.549408297,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":996.549452592,"data":"item 25 of 140, 10s elapsed\n"}
+,{"stream_name":"stdout","time":996.549457793,"data":"item 50 of 140, 21s elapsed\n"}
+,{"stream_name":"stdout","time":996.549479213,"data":"item 75 of 140, 31s elapsed\n"}
+,{"stream_name":"stdout","time":996.549484976,"data":"item 100 of 140, 42s elapsed\n"}
+,{"stream_name":"stdout","time":996.54948956,"data":"item 125 of 140, 53s elapsed\n"}
+,{"stream_name":"stdout","time":996.549493602,"data":"item 140 of 140, 59s elapsed\n"}
+,{"stream_name":"stdout","time":996.549498544,"data":"\n"}
+,{"stream_name":"stdout","time":996.549502617,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":996.549507048,"data":"  cache        results/activation_cache/Qwen_Qwen2.5-3B-Instruct/3eac7c59e34f\n"}
+,{"stream_name":"stdout","time":996.549511252,"data":"  elapsed      92.8s\n"}
+,{"stream_name":"stdout","time":996.549515192,"data":"  fallbacks    claim_end: 0\n"}
+,{"stream_name":"stdout","time":996.549537196,"data":"\n"}
+,{"stream_name":"stdout","time":996.549540127,"data":"  DATASET HASH — run_e1 must be given exactly this string:\n"}
+,{"stream_name":"stdout","time":996.549543365,"data":"\n"}
+,{"stream_name":"stdout","time":996.549545641,"data":"      3eac7c59e34f\n"}
+,{"stream_name":"stdout","time":996.549547834,"data":"\n"}
+,{"stream_name":"stdout","time":996.549550076,"data":"  (copy-pasting the wrong hash silently analyzes a different dataset)\n"}
+,{"stream_name":"stdout","time":996.549552527,"data":"========================================================================\n"}
+,{"stream_name":"stdout","time":997.906277653,"data":"\n"}
+,{"stream_name":"stdout","time":997.906314638,"data":"$ /usr/bin/python3 scripts/run_e3_directions.py --model Qwen/Qwen2.5-3B-Instruct\n"}
+,{"stream_name":"stdout","time":1000.405862129,"data":"==============================================================================\n"}
+,{"stream_name":"stdout","time":1000.405884559,"data":"  model Qwen/Qwen2.5-3B-Instruct   position claim_end   layers 36\n"}
+,{"stream_name":"stdout","time":1000.405887699,"data":"  layer mind acc  plc acc    |raw|    |act|  raw/act  cos plc cos base\n"}
+,{"stream_name":"stdout","time":1000.405890355,"data":"      0    0.750    0.543     5.56     22.3    0.249   +0.049      n/a\n"}
+,{"stream_name":"stdout","time":1000.405892781,"data":"      1    0.750    0.579     6.14     26.4    0.233   +0.110      n/a\n"}
+,{"stream_name":"stdout","time":1000.405895086,"data":"      2    0.750    0.579     6.57     27.5    0.239   +0.120      n/a\n"}
+,{"stream_name":"stdout","time":1000.405897726,"data":"      3    0.750    0.571     7.19     29.3    0.245   +0.135      n/a\n"}
+,{"stream_name":"stdout","time":1000.405900982,"data":"      4    0.714    0.593     8.32     32.1    0.259   +0.179      n/a\n"}
+,{"stream_name":"stdout","time":1000.405919495,"data":"      5    0.708    0.593     9.79     37.4    0.262   +0.059      n/a\n"}
+,{"stream_name":"stdout","time":1000.405923531,"data":"      6    0.756    0.850    10.65     40.7    0.262   +0.042      n/a\n"}
+,{"stream_name":"stdout","time":1000.405927887,"data":"      7    0.750    0.864    11.33     44.1    0.257   +0.062      n/a\n"}
+,{"stream_name":"stdout","time":1000.40593143,"data":"      8    0.750    0.843    12.03     47.1    0.255   +0.084      n/a\n"}
+,{"stream_name":"stdout","time":1000.405935457,"data":"      9    0.750    0.814    13.91     52.1    0.267   +0.134      n/a\n"}
+,{"stream_name":"stdout","time":1000.405939319,"data":"     10    0.750    0.864    14.69     54.6    0.269   +0.151      n/a\n"}
+,{"stream_name":"stdout","time":1000.405942909,"data":"     11    0.756    0.850    15.76     60.4    0.261   +0.143      n/a\n"}
+,{"stream_name":"stdout","time":1000.405946252,"data":"     12    0.780    0.829    15.68     63.4    0.247   +0.103      n/a\n"}
+,{"stream_name":"stdout","time":1000.405949605,"data":"     13    0.756    0.850    16.23     65.0    0.250   +0.158      n/a\n"}
+,{"stream_name":"stdout","time":1000.405953056,"data":"     14    0.768    0.864    17.55     68.3    0.257   +0.247      n/a\n"}
+,{"stream_name":"stdout","time":1000.405961568,"data":"     15    0.774    0.879    18.25     68.5    0.266   +0.279      n/a\n"}
+,{"stream_name":"stdout","time":1000.405964717,"data":"     16    0.798    0.900    18.99     71.6    0.265   +0.356      n/a\n"}
+,{"stream_name":"stdout","time":1000.405966985,"data":"     17    0.762    0.879    19.09     69.9    0.273   +0.315      n/a\n"}
+,{"stream_name":"stdout","time":1000.405969232,"data":"     18    0.792    0.886    19.45     77.8    0.250   +0.345      n/a\n"}
+,{"stream_name":"stdout","time":1000.405971554,"data":"     19    0.780    0.886    19.77     77.2    0.256   +0.320      n/a\n"}
+,{"stream_name":"stdout","time":1000.405984044,"data":"     20    0.750    0.879    20.09     83.1    0.242   +0.297      n/a\n"}
+,{"stream_name":"stdout","time":1000.40598643,"data":"     21    0.762    0.871    20.26     82.3    0.246   +0.294      n/a\n"}
+,{"stream_name":"stdout","time":1000.405988711,"data":"     22    0.762    0.871    20.09     79.6    0.252   +0.285      n/a\n"}
+,{"stream_name":"stdout","time":1000.405991014,"data":"     23    0.851    0.886    20.77     85.7    0.242   +0.283      n/a\n"}
+,{"stream_name":"stdout","time":1000.405993244,"data":"     24    0.798    0.864    23.27     94.8    0.245   +0.331      n/a\n"}
+,{"stream_name":"stdout","time":1000.405996986,"data":"     25    0.750    0.857    24.08    102.5    0.235   +0.314      n/a\n"}
+,{"stream_name":"stdout","time":1000.405999317,"data":"     26    0.786    0.850    25.57    111.2    0.230   +0.331      n/a\n"}
+,{"stream_name":"stdout","time":1000.406001792,"data":"     27    0.744    0.843    27.39    122.3    0.224   +0.327      n/a\n"}
+,{"stream_name":"stdout","time":1000.406017041,"data":"     28    0.768    0.843    29.95    141.2    0.212   +0.332      n/a\n"}
+,{"stream_name":"stdout","time":1000.406020914,"data":"     29    0.768    0.850    32.59    152.2    0.214   +0.334      n/a\n"}
+,{"stream_name":"stdout","time":1000.406024647,"data":"     30    0.810    0.843    38.80    186.9    0.208   +0.434      n/a\n"}
+,{"stream_name":"stdout","time":1000.406028478,"data":"     31    0.899    0.843    42.82    233.5    0.183   +0.420      n/a\n"}
+,{"stream_name":"stdout","time":1000.406032526,"data":"     32    0.893    0.850    46.15    275.6    0.167   +0.410      n/a\n"}
+,{"stream_name":"stdout","time":1000.406036357,"data":"     33    0.887    0.857    45.17    353.9    0.128   +0.433      n/a\n"}
+,{"stream_name":"stdout","time":1000.406040216,"data":"     34    0.887    0.864    48.30    417.2    0.116   +0.424      n/a\n"}
+,{"stream_name":"stdout","time":1000.406043777,"data":"     35    0.792    0.814    52.41    368.7    0.142   +0.357      n/a\n"}
+,{"stream_name":"stdout","time":1000.406047104,"data":"\n"}
+,{"stream_name":"stdout","time":1000.406050204,"data":"  cos with base: skipped: no cache for none (no comparison model)\n"}
+,{"stream_name":"stdout","time":1000.40605359,"data":"  cos with frozen E1 files: none found\n"}
+,{"stream_name":"stdout","time":1000.406056909,"data":"  saved results/directions/e3/Qwen_Qwen2.5-3B-Instruct_claim_end_directions.npz\n"}
+,{"stream_name":"stdout","time":1000.406060244,"data":"        results/directions/e3/Qwen_Qwen2.5-3B-Instruct_claim_end_directions.json\n"}
+,{"stream_name":"stdout","time":1000.406063705,"data":"==============================================================================\n"}
+,{"stream_name":"stdout","time":1000.578981773,"data":"\n"}
+,{"stream_name":"stdout","time":1000.579012162,"data":"Qwen/Qwen2.5-3B-Instruct: 36 layers; sweep layers [11, 13, 15, 17, 19, 21, 23, 25, 27]\n"}
+,{"stream_name":"stdout","time":1000.579016193,"data":"\n"}
+,{"stream_name":"stdout","time":1000.579018673,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 11 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":1009.198111044,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":1009.662615008,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  61%|██████    | 263/434 [00:00\u003c00:00, 2628.57it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3191.16it/s]\n"}
+,{"stream_name":"stdout","time":1624.459129953,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":1624.459180465,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":1624.459188201,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":1624.459193807,"data":"  prefill 3/5 mind ×+2 (354s)\n"}
+,{"stream_name":"stdout","time":1624.459199026,"data":"  prefill 4/5 random ×-2 (472s)\n"}
+,{"stream_name":"stdout","time":1624.459203451,"data":"  prefill 5/5 random ×+2 (590s)\n"}
+,{"stream_name":"stdout","time":1624.459207869,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L11.csv\n"}
+,{"stream_name":"stdout","time":1625.846419057,"data":"\n"}
+,{"stream_name":"stdout","time":1625.846461044,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 13 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":1634.776630085,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":1635.260238888,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  52%|█████▏    | 224/434 [00:00\u003c00:00, 2231.88it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3132.79it/s]\n"}
+,{"stream_name":"stdout","time":2251.376997404,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":2251.37705064,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":2251.37705705,"data":"  prefill 2/5 mind ×-2 (237s)\n"}
+,{"stream_name":"stdout","time":2251.377079289,"data":"  prefill 3/5 mind ×+2 (355s)\n"}
+,{"stream_name":"stdout","time":2251.377084833,"data":"  prefill 4/5 random ×-2 (473s)\n"}
+,{"stream_name":"stdout","time":2251.377089727,"data":"  prefill 5/5 random ×+2 (591s)\n"}
+,{"stream_name":"stdout","time":2251.377095082,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L13.csv\n"}
+,{"stream_name":"stdout","time":2252.724193436,"data":"\n"}
+,{"stream_name":"stdout","time":2252.724241839,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 15 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":2261.441641525,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2261.916012693,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  55%|█████▌    | 239/434 [00:00\u003c00:00, 2388.93it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3215.99it/s]\n"}
+,{"stream_name":"stdout","time":2876.93766264,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":2876.937733453,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":2876.937750856,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":2876.937771539,"data":"  prefill 3/5 mind ×+2 (354s)\n"}
+,{"stream_name":"stdout","time":2876.937775278,"data":"  prefill 4/5 random ×-2 (472s)\n"}
+,{"stream_name":"stdout","time":2876.937778256,"data":"  prefill 5/5 random ×+2 (590s)\n"}
+,{"stream_name":"stdout","time":2876.937808694,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L15.csv\n"}
+,{"stream_name":"stdout","time":2878.299733158,"data":"\n"}
+,{"stream_name":"stdout","time":2878.299771255,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 17 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":2887.162993509,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2887.620500326,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  54%|█████▍    | 236/434 [00:00\u003c00:00, 2357.75it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3402.34it/s]\n"}
+,{"stream_name":"stdout","time":3502.895233001,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":3502.895283493,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":3502.89528913,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":3502.895292119,"data":"  prefill 3/5 mind ×+2 (354s)\n"}
+,{"stream_name":"stdout","time":3502.895295018,"data":"  prefill 4/5 random ×-2 (472s)\n"}
+,{"stream_name":"stdout","time":3502.8952979,"data":"  prefill 5/5 random ×+2 (590s)\n"}
+,{"stream_name":"stdout","time":3502.895300843,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L17.csv\n"}
+,{"stream_name":"stdout","time":3504.26428838,"data":"\n"}
+,{"stream_name":"stdout","time":3504.264330793,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 19 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":3513.134891577,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":3513.617047557,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  56%|█████▌    | 241/434 [00:00\u003c00:00, 2392.85it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3220.10it/s]\n"}
+,{"stream_name":"stdout","time":4128.951819558,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":4128.951868091,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":4128.951881878,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":4128.95188545,"data":"  prefill 3/5 mind ×+2 (355s)\n"}
+,{"stream_name":"stdout","time":4128.951888912,"data":"  prefill 4/5 random ×-2 (473s)\n"}
+,{"stream_name":"stdout","time":4128.951892162,"data":"  prefill 5/5 random ×+2 (591s)\n"}
+,{"stream_name":"stdout","time":4128.951895324,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L19.csv\n"}
+,{"stream_name":"stdout","time":4130.28344227,"data":"\n"}
+,{"stream_name":"stdout","time":4130.283481037,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 21 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":4138.987256826,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":4139.45921172,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  53%|█████▎    | 232/434 [00:00\u003c00:00, 2292.54it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3490.68it/s]\n"}
+,{"stream_name":"stdout","time":4754.913856451,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":4754.913909824,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":4754.913917581,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":4754.913922301,"data":"  prefill 3/5 mind ×+2 (355s)\n"}
+,{"stream_name":"stdout","time":4754.913926802,"data":"  prefill 4/5 random ×-2 (473s)\n"}
+,{"stream_name":"stdout","time":4754.913932114,"data":"  prefill 5/5 random ×+2 (591s)\n"}
+,{"stream_name":"stdout","time":4754.913936777,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L21.csv\n"}
+,{"stream_name":"stdout","time":4756.405306414,"data":"\n"}
+,{"stream_name":"stdout","time":4756.405347413,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 23 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":4765.417311133,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":4765.894123781,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  54%|█████▍    | 235/434 [00:00\u003c00:00, 2346.12it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3209.75it/s]\n"}
+,{"stream_name":"stdout","time":5382.443508477,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":5382.44355292,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":5382.44357081,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":5382.443576886,"data":"  prefill 3/5 mind ×+2 (355s)\n"}
+,{"stream_name":"stdout","time":5382.443604746,"data":"  prefill 4/5 random ×-2 (473s)\n"}
+,{"stream_name":"stdout","time":5382.44361106,"data":"  prefill 5/5 random ×+2 (591s)\n"}
+,{"stream_name":"stdout","time":5382.443616406,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L23.csv\n"}
+,{"stream_name":"stdout","time":5383.818802787,"data":"\n"}
+,{"stream_name":"stdout","time":5383.818846156,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 25 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":5392.649110511,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":5393.109571062,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  58%|█████▊    | 252/434 [00:00\u003c00:00, 2513.00it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3309.92it/s]\n"}
+,{"stream_name":"stdout","time":6008.935628869,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":6008.935692113,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":6008.935697129,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":6008.935700339,"data":"  prefill 3/5 mind ×+2 (354s)\n"}
+,{"stream_name":"stdout","time":6008.935713411,"data":"  prefill 4/5 random ×-2 (473s)\n"}
+,{"stream_name":"stdout","time":6008.935716022,"data":"  prefill 5/5 random ×+2 (591s)\n"}
+,{"stream_name":"stdout","time":6008.935718448,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L25.csv\n"}
+,{"stream_name":"stdout","time":6010.282015621,"data":"\n"}
+,{"stream_name":"stdout","time":6010.282063773,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --skip-dial --conditions mind,random --mults=-2,2 --layer 27 --tag sweep --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":6018.884332398,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":6019.352410923,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  54%|█████▍    | 234/434 [00:00\u003c00:00, 2321.89it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3291.66it/s]\n"}
+,{"stream_name":"stdout","time":6633.713347087,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":6633.713428932,"data":"  prefill 1/5 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":6633.713436726,"data":"  prefill 2/5 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":6633.713441229,"data":"  prefill 3/5 mind ×+2 (354s)\n"}
+,{"stream_name":"stdout","time":6633.713445983,"data":"  prefill 4/5 random ×-2 (472s)\n"}
+,{"stream_name":"stdout","time":6633.713456593,"data":"  prefill 5/5 random ×+2 (590s)\n"}
+,{"stream_name":"stdout","time":6633.713459878,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_sweep_L27.csv\n"}
+,{"stream_name":"stdout","time":6635.30570048,"data":"\n"}
+,{"stream_name":"stdout","time":6635.305726763,"data":"$ /usr/bin/python3 scripts/pick_e3_layer.py --dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --n-layers 36\n"}
+,{"stream_name":"stdout","time":6636.254567201,"data":"layer  human mind−random    ±SE digit mass\n"}
+,{"stream_name":"stdout","time":6636.254618512,"data":"   11              +0.50   0.19       1.00  ← chosen\n"}
+,{"stream_name":"stdout","time":6636.254625317,"data":"   13              +0.32   0.11       1.00\n"}
+,{"stream_name":"stdout","time":6636.254630491,"data":"   15              +0.06   0.09       1.00\n"}
+,{"stream_name":"stdout","time":6636.254635315,"data":"   17              +0.44   0.13       1.00\n"}
+,{"stream_name":"stdout","time":6636.254640127,"data":"   19              -0.11   0.16       1.00\n"}
+,{"stream_name":"stdout","time":6636.25464676,"data":"   21              +0.34   0.13       1.00\n"}
+,{"stream_name":"stdout","time":6636.254655831,"data":"   23              -0.34   0.10       1.00\n"}
+,{"stream_name":"stdout","time":6636.254659289,"data":"   25              +0.20   0.31       1.00\n"}
+,{"stream_name":"stdout","time":6636.254662446,"data":"   27              -0.09   0.13       1.00\n"}
+,{"stream_name":"stdout","time":6636.25466565,"data":"LAYER=11\n"}
+,{"stream_name":"stdout","time":6636.346198087,"data":"\n"}
+,{"stream_name":"stdout","time":6636.346226649,"data":"$ /usr/bin/python3 scripts/run_e3_dial_prefill.py --model Qwen/Qwen2.5-3B-Instruct --conditions mind,placebo,ortho,random --mults=-2,-1,1,2 --layer 11 --out-dir results/e3_steering/Qwen_Qwen2.5-3B-Instruct --device cuda\n"}
+,{"stream_name":"stderr","time":6646.242047772,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":6646.734601147,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  54%|█████▍    | 234/434 [00:00\u003c00:00, 2331.68it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3156.99it/s]\n"}
+,{"stream_name":"stdout","time":8738.43237285,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":8738.432438958,"data":"dial: 108 questions × 36 layers (59s) → results/e3_steering/Qwen_Qwen2.5-3B-Instruct/dial.csv\n"}
+,{"stream_name":"stdout","time":8738.432447912,"data":"  prefill 1/17 none ×+0 (118s)\n"}
+,{"stream_name":"stdout","time":8738.432452712,"data":"  prefill 2/17 mind ×-2 (236s)\n"}
+,{"stream_name":"stdout","time":8738.432456879,"data":"  prefill 3/17 mind ×-1 (354s)\n"}
+,{"stream_name":"stdout","time":8738.432460984,"data":"  prefill 4/17 mind ×+1 (472s)\n"}
+,{"stream_name":"stdout","time":8738.432465035,"data":"  prefill 5/17 mind ×+2 (590s)\n"}
+,{"stream_name":"stdout","time":8738.432469116,"data":"  prefill 6/17 placebo ×-2 (708s)\n"}
+,{"stream_name":"stdout","time":8738.432473256,"data":"  prefill 7/17 placebo ×-1 (826s)\n"}
+,{"stream_name":"stdout","time":8738.432483161,"data":"  prefill 8/17 placebo ×+1 (945s)\n"}
+,{"stream_name":"stdout","time":8738.432486136,"data":"  prefill 9/17 placebo ×+2 (1063s)\n"}
+,{"stream_name":"stdout","time":8738.432488829,"data":"  prefill 10/17 ortho ×-2 (1181s)\n"}
+,{"stream_name":"stdout","time":8738.432491537,"data":"  prefill 11/17 ortho ×-1 (1299s)\n"}
+,{"stream_name":"stdout","time":8738.43249461,"data":"  prefill 12/17 ortho ×+1 (1417s)\n"}
+,{"stream_name":"stdout","time":8738.432497765,"data":"  prefill 13/17 ortho ×+2 (1535s)\n"}
+,{"stream_name":"stdout","time":8738.432500629,"data":"  prefill 14/17 random ×-2 (1653s)\n"}
+,{"stream_name":"stdout","time":8738.432503462,"data":"  prefill 15/17 random ×-1 (1771s)\n"}
+,{"stream_name":"stdout","time":8738.432506281,"data":"  prefill 16/17 random ×+1 (1889s)\n"}
+,{"stream_name":"stdout","time":8738.432509094,"data":"  prefill 17/17 random ×+2 (2007s)\n"}
+,{"stream_name":"stdout","time":8738.432512324,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/prefill_L11.csv\n"}
+,{"stream_name":"stdout","time":8739.790556725,"data":"\n"}
+,{"stream_name":"stdout","time":8739.790603016,"data":"$ /usr/bin/python3 scripts/run_e3_steering.py --model Qwen/Qwen2.5-3B-Instruct --others all --battery-n -1 --extra data/steering/extra_questions.csv --layers 11 --mults=-2,-1,1,2 --conditions mind,placebo,ortho,random --device cuda --out results/e3_steering/Qwen_Qwen2.5-3B-Instruct/main_L11.csv\n"}
+,{"stream_name":"stderr","time":8748.477829381,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":8748.821669368,"data":"158 items × 17 conditions = 2686 answers\n"}
+,{"stream_name":"stderr","time":8748.948564443,"data":"\rLoading weights:   0%|          | 0/434 [00:00\u003c?, ?it/s]\rLoading weights:  53%|█████▎    | 230/434 [00:00\u003c00:00, 2282.11it/s]\rLoading weights: 100%|██████████| 434/434 [00:00\u003c00:00, 3443.53it/s]\n"}
+,{"stream_name":"stdout","time":13809.648648946,"data":"Loaded pretrained model Qwen/Qwen2.5-3B-Instruct into HookedTransformer\n"}
+,{"stream_name":"stdout","time":13809.648690994,"data":"  1/17 none L-1 ×+0  (279s)\n"}
+,{"stream_name":"stdout","time":13809.648699265,"data":"  2/17 mind L11 ×-2  (588s)\n"}
+,{"stream_name":"stdout","time":13809.648702491,"data":"  3/17 mind L11 ×-1  (893s)\n"}
+,{"stream_name":"stdout","time":13809.648734062,"data":"  4/17 mind L11 ×+1  (1185s)\n"}
+,{"stream_name":"stdout","time":13809.648738561,"data":"  5/17 mind L11 ×+2  (1485s)\n"}
+,{"stream_name":"stdout","time":13809.648742662,"data":"  6/17 placebo L11 ×-2  (1815s)\n"}
+,{"stream_name":"stdout","time":13809.648746736,"data":"  7/17 placebo L11 ×-1  (2086s)\n"}
+,{"stream_name":"stdout","time":13809.648750383,"data":"  8/17 placebo L11 ×+1  (2384s)\n"}
+,{"stream_name":"stdout","time":13809.648753761,"data":"  9/17 placebo L11 ×+2  (2703s)\n"}
+,{"stream_name":"stdout","time":13809.64875719,"data":"  10/17 ortho L11 ×-2  (2999s)\n"}
+,{"stream_name":"stdout","time":13809.648760617,"data":"  11/17 ortho L11 ×-1  (3298s)\n"}
+,{"stream_name":"stdout","time":13809.648764056,"data":"  12/17 ortho L11 ×+1  (3584s)\n"}
+,{"stream_name":"stdout","time":13809.648767352,"data":"  13/17 ortho L11 ×+2  (3868s)\n"}
+,{"stream_name":"stdout","time":13809.648770778,"data":"  14/17 random L11 ×-2  (4156s)\n"}
+,{"stream_name":"stdout","time":13809.648776084,"data":"  15/17 random L11 ×-1  (4430s)\n"}
+,{"stream_name":"stdout","time":13809.648782608,"data":"  16/17 random L11 ×+1  (4735s)\n"}
+,{"stream_name":"stdout","time":13809.648784994,"data":"  17/17 random L11 ×+2  (5036s)\n"}
+,{"stream_name":"stdout","time":13809.648787458,"data":"saved results/e3_steering/Qwen_Qwen2.5-3B-Instruct/main_L11.csv\n"}
+,{"stream_name":"stdout","time":13810.992475186,"data":"\n"}
+,{"stream_name":"stdout","time":13810.992503335,"data":"done: Qwen/Qwen2.5-3B-Instruct, steering layer 11\n"}
+,{"stream_name":"stderr","time":13812.334210222,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13812.33423741,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":13812.801476218,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":13812.801500466,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13813.763296013,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13815.226784602,"data":"[NbConvertApp] Writing 276708 bytes to __results__.html\n"}
+]

@@ -1,0 +1,379 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "position": "claim_end",
+  "train_templates": "1,2,3,4,5",
+  "heldout_templates": "6,7",
+  "hashes": {
+    "core_hash": "6bfee5fdf7cf",
+    "heldout_hash": "1d82440d3c1a",
+    "placebo_hash": "1a4267a2af9c",
+    "placebo_heldout_hash": "3eac7c59e34f"
+  },
+  "npz": "results/directions/e3/Qwen_Qwen2.5-3B-Instruct_claim_end_directions.npz",
+  "per_layer": [
+    {
+      "layer": 0,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.5428571428571428,
+      "mind_raw_norm": 5.5601400714740965,
+      "act_norm": 22.29071044921875,
+      "raw_over_act": 0.24943754413484698,
+      "cos_mind_placebo": 0.0487861876629935,
+      "cos_with_base": null
+    },
+    {
+      "layer": 1,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.5785714285714286,
+      "mind_raw_norm": 6.139493674566904,
+      "act_norm": 26.3907527923584,
+      "raw_over_act": 0.23263806541905965,
+      "cos_mind_placebo": 0.10961656140702644,
+      "cos_with_base": null
+    },
+    {
+      "layer": 2,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.5785714285714286,
+      "mind_raw_norm": 6.571134543940864,
+      "act_norm": 27.48365592956543,
+      "raw_over_act": 0.23909244682662442,
+      "cos_mind_placebo": 0.12010717759155576,
+      "cos_with_base": null
+    },
+    {
+      "layer": 3,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.5714285714285714,
+      "mind_raw_norm": 7.188637826596348,
+      "act_norm": 29.299097061157227,
+      "raw_over_act": 0.24535356197466443,
+      "cos_mind_placebo": 0.13513573825286523,
+      "cos_with_base": null
+    },
+    {
+      "layer": 4,
+      "mind_heldout_acc": 0.7142857142857143,
+      "placebo_heldout_acc": 0.5928571428571429,
+      "mind_raw_norm": 8.320278143019475,
+      "act_norm": 32.10434341430664,
+      "raw_over_act": 0.25916362890984135,
+      "cos_mind_placebo": 0.17913107422669747,
+      "cos_with_base": null
+    },
+    {
+      "layer": 5,
+      "mind_heldout_acc": 0.7083333333333334,
+      "placebo_heldout_acc": 0.5928571428571429,
+      "mind_raw_norm": 9.787211522903572,
+      "act_norm": 37.36931228637695,
+      "raw_over_act": 0.26190504786119695,
+      "cos_mind_placebo": 0.0586724294346399,
+      "cos_with_base": null
+    },
+    {
+      "layer": 6,
+      "mind_heldout_acc": 0.7559523809523809,
+      "placebo_heldout_acc": 0.85,
+      "mind_raw_norm": 10.645260735234416,
+      "act_norm": 40.660003662109375,
+      "raw_over_act": 0.26181160296241246,
+      "cos_mind_placebo": 0.04162625948842074,
+      "cos_with_base": null
+    },
+    {
+      "layer": 7,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.8642857142857143,
+      "mind_raw_norm": 11.328251100953121,
+      "act_norm": 44.119224548339844,
+      "raw_over_act": 0.2567645106396003,
+      "cos_mind_placebo": 0.061561649210355215,
+      "cos_with_base": null
+    },
+    {
+      "layer": 8,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.8428571428571429,
+      "mind_raw_norm": 12.031257370782685,
+      "act_norm": 47.12205123901367,
+      "raw_over_act": 0.2553211724540053,
+      "cos_mind_placebo": 0.08389099776132929,
+      "cos_with_base": null
+    },
+    {
+      "layer": 9,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.8142857142857143,
+      "mind_raw_norm": 13.914199279552726,
+      "act_norm": 52.07469940185547,
+      "raw_over_act": 0.2671969197974276,
+      "cos_mind_placebo": 0.13444002678702502,
+      "cos_with_base": null
+    },
+    {
+      "layer": 10,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.8642857142857143,
+      "mind_raw_norm": 14.690805285700163,
+      "act_norm": 54.63542556762695,
+      "raw_over_act": 0.26888790803900836,
+      "cos_mind_placebo": 0.1510268020787058,
+      "cos_with_base": null
+    },
+    {
+      "layer": 11,
+      "mind_heldout_acc": 0.7559523809523809,
+      "placebo_heldout_acc": 0.85,
+      "mind_raw_norm": 15.76185037385473,
+      "act_norm": 60.42836380004883,
+      "raw_over_act": 0.2608352995624547,
+      "cos_mind_placebo": 0.14310845264825833,
+      "cos_with_base": null
+    },
+    {
+      "layer": 12,
+      "mind_heldout_acc": 0.7797619047619048,
+      "placebo_heldout_acc": 0.8285714285714286,
+      "mind_raw_norm": 15.679210859525227,
+      "act_norm": 63.412811279296875,
+      "raw_over_act": 0.24725620175499463,
+      "cos_mind_placebo": 0.10340738910447582,
+      "cos_with_base": null
+    },
+    {
+      "layer": 13,
+      "mind_heldout_acc": 0.7559523809523809,
+      "placebo_heldout_acc": 0.85,
+      "mind_raw_norm": 16.228324838607715,
+      "act_norm": 64.98194122314453,
+      "raw_over_act": 0.24973591944384227,
+      "cos_mind_placebo": 0.15755576944041003,
+      "cos_with_base": null
+    },
+    {
+      "layer": 14,
+      "mind_heldout_acc": 0.7678571428571429,
+      "placebo_heldout_acc": 0.8642857142857143,
+      "mind_raw_norm": 17.554859966533662,
+      "act_norm": 68.28821563720703,
+      "raw_over_act": 0.2570701226079313,
+      "cos_mind_placebo": 0.2466064894808613,
+      "cos_with_base": null
+    },
+    {
+      "layer": 15,
+      "mind_heldout_acc": 0.7738095238095238,
+      "placebo_heldout_acc": 0.8785714285714286,
+      "mind_raw_norm": 18.25171584669498,
+      "act_norm": 68.49393463134766,
+      "raw_over_act": 0.26647200142509714,
+      "cos_mind_placebo": 0.27944857914063714,
+      "cos_with_base": null
+    },
+    {
+      "layer": 16,
+      "mind_heldout_acc": 0.7976190476190477,
+      "placebo_heldout_acc": 0.9,
+      "mind_raw_norm": 18.991793055630414,
+      "act_norm": 71.62873077392578,
+      "raw_over_act": 0.265142113373085,
+      "cos_mind_placebo": 0.35648581814363456,
+      "cos_with_base": null
+    },
+    {
+      "layer": 17,
+      "mind_heldout_acc": 0.7619047619047619,
+      "placebo_heldout_acc": 0.8785714285714286,
+      "mind_raw_norm": 19.092632628127493,
+      "act_norm": 69.94502258300781,
+      "raw_over_act": 0.2729662801305005,
+      "cos_mind_placebo": 0.31477341754203775,
+      "cos_with_base": null
+    },
+    {
+      "layer": 18,
+      "mind_heldout_acc": 0.7916666666666666,
+      "placebo_heldout_acc": 0.8857142857142857,
+      "mind_raw_norm": 19.450333925782253,
+      "act_norm": 77.8448486328125,
+      "raw_over_act": 0.24986025751720345,
+      "cos_mind_placebo": 0.34463897864119913,
+      "cos_with_base": null
+    },
+    {
+      "layer": 19,
+      "mind_heldout_acc": 0.7797619047619048,
+      "placebo_heldout_acc": 0.8857142857142857,
+      "mind_raw_norm": 19.768157736838692,
+      "act_norm": 77.19280242919922,
+      "raw_over_act": 0.2560880951947551,
+      "cos_mind_placebo": 0.31971807999248136,
+      "cos_with_base": null
+    },
+    {
+      "layer": 20,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.8785714285714286,
+      "mind_raw_norm": 20.090423789182417,
+      "act_norm": 83.11897277832031,
+      "raw_over_act": 0.24170683440426907,
+      "cos_mind_placebo": 0.29713817291182193,
+      "cos_with_base": null
+    },
+    {
+      "layer": 21,
+      "mind_heldout_acc": 0.7619047619047619,
+      "placebo_heldout_acc": 0.8714285714285714,
+      "mind_raw_norm": 20.258246329783514,
+      "act_norm": 82.34628295898438,
+      "raw_over_act": 0.2460128812356216,
+      "cos_mind_placebo": 0.2941109596625043,
+      "cos_with_base": null
+    },
+    {
+      "layer": 22,
+      "mind_heldout_acc": 0.7619047619047619,
+      "placebo_heldout_acc": 0.8714285714285714,
+      "mind_raw_norm": 20.090942212705123,
+      "act_norm": 79.63634490966797,
+      "raw_over_act": 0.2522835802609275,
+      "cos_mind_placebo": 0.28514450978878186,
+      "cos_with_base": null
+    },
+    {
+      "layer": 23,
+      "mind_heldout_acc": 0.8511904761904762,
+      "placebo_heldout_acc": 0.8857142857142857,
+      "mind_raw_norm": 20.768853326029113,
+      "act_norm": 85.73429870605469,
+      "raw_over_act": 0.24224672784968362,
+      "cos_mind_placebo": 0.2825086612646535,
+      "cos_with_base": null
+    },
+    {
+      "layer": 24,
+      "mind_heldout_acc": 0.7976190476190477,
+      "placebo_heldout_acc": 0.8642857142857143,
+      "mind_raw_norm": 23.27450844665985,
+      "act_norm": 94.83326721191406,
+      "raw_over_act": 0.24542556774565957,
+      "cos_mind_placebo": 0.33060978369415944,
+      "cos_with_base": null
+    },
+    {
+      "layer": 25,
+      "mind_heldout_acc": 0.75,
+      "placebo_heldout_acc": 0.8571428571428571,
+      "mind_raw_norm": 24.07874652561337,
+      "act_norm": 102.51869201660156,
+      "raw_over_act": 0.23487176876694965,
+      "cos_mind_placebo": 0.3141251416422146,
+      "cos_with_base": null
+    },
+    {
+      "layer": 26,
+      "mind_heldout_acc": 0.7857142857142857,
+      "placebo_heldout_acc": 0.85,
+      "mind_raw_norm": 25.567445200981933,
+      "act_norm": 111.18938446044922,
+      "raw_over_act": 0.22994501970713255,
+      "cos_mind_placebo": 0.3310824745765128,
+      "cos_with_base": null
+    },
+    {
+      "layer": 27,
+      "mind_heldout_acc": 0.7440476190476191,
+      "placebo_heldout_acc": 0.8428571428571429,
+      "mind_raw_norm": 27.38965954030138,
+      "act_norm": 122.31793212890625,
+      "raw_over_act": 0.2239218654500834,
+      "cos_mind_placebo": 0.3274959196097031,
+      "cos_with_base": null
+    },
+    {
+      "layer": 28,
+      "mind_heldout_acc": 0.7678571428571429,
+      "placebo_heldout_acc": 0.8428571428571429,
+      "mind_raw_norm": 29.947609553647737,
+      "act_norm": 141.2455596923828,
+      "raw_over_act": 0.21202513989728466,
+      "cos_mind_placebo": 0.3324570148899767,
+      "cos_with_base": null
+    },
+    {
+      "layer": 29,
+      "mind_heldout_acc": 0.7678571428571429,
+      "placebo_heldout_acc": 0.85,
+      "mind_raw_norm": 32.5897786751689,
+      "act_norm": 152.1733856201172,
+      "raw_over_act": 0.21416214499245892,
+      "cos_mind_placebo": 0.3335233359106829,
+      "cos_with_base": null
+    },
+    {
+      "layer": 30,
+      "mind_heldout_acc": 0.8095238095238095,
+      "placebo_heldout_acc": 0.8428571428571429,
+      "mind_raw_norm": 38.79788708428916,
+      "act_norm": 186.9292755126953,
+      "raw_over_act": 0.2075538300668918,
+      "cos_mind_placebo": 0.4336912174292259,
+      "cos_with_base": null
+    },
+    {
+      "layer": 31,
+      "mind_heldout_acc": 0.8988095238095238,
+      "placebo_heldout_acc": 0.8428571428571429,
+      "mind_raw_norm": 42.823270745964436,
+      "act_norm": 233.50778198242188,
+      "raw_over_act": 0.18339119314313948,
+      "cos_mind_placebo": 0.41990566476122104,
+      "cos_with_base": null
+    },
+    {
+      "layer": 32,
+      "mind_heldout_acc": 0.8928571428571429,
+      "placebo_heldout_acc": 0.85,
+      "mind_raw_norm": 46.15495424201072,
+      "act_norm": 275.5636291503906,
+      "raw_over_act": 0.16749291038267375,
+      "cos_mind_placebo": 0.41013020476396445,
+      "cos_with_base": null
+    },
+    {
+      "layer": 33,
+      "mind_heldout_acc": 0.8869047619047619,
+      "placebo_heldout_acc": 0.8571428571428571,
+      "mind_raw_norm": 45.17475981647257,
+      "act_norm": 353.87835693359375,
+      "raw_over_act": 0.12765618165495704,
+      "cos_mind_placebo": 0.43309160920014644,
+      "cos_with_base": null
+    },
+    {
+      "layer": 34,
+      "mind_heldout_acc": 0.8869047619047619,
+      "placebo_heldout_acc": 0.8642857142857143,
+      "mind_raw_norm": 48.29554567368562,
+      "act_norm": 417.20001220703125,
+      "raw_over_act": 0.1157611319764762,
+      "cos_mind_placebo": 0.42429470156591714,
+      "cos_with_base": null
+    },
+    {
+      "layer": 35,
+      "mind_heldout_acc": 0.7916666666666666,
+      "placebo_heldout_acc": 0.8142857142857143,
+      "mind_raw_norm": 52.40832907135288,
+      "act_norm": 368.66375732421875,
+      "raw_over_act": 0.1421575298091012,
+      "cos_mind_placebo": 0.3566697523998525,
+      "cos_with_base": null
+    }
+  ],
+  "cos_with_base_note": "skipped: no cache for none (no comparison model)",
+  "cos_with_e1_frozen_files": {},
+  "git_commit": "c899884328bf092b41fe37c6605557fba5ffc93f",
+  "created_utc": "2026-12-15T13:47:54+00:00"
+}
