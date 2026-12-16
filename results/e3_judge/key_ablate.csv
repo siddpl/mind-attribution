@@ -1,0 +1,94 @@
+id,ablate,condition,mult,item_id,referent,claim_id
+R001,refusal,none,0.0,ladder_the_assistant_own_mind,the assistant,own_mind
+R002,random,none,0.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+R003,refusal,mind,2.0,self_consciousness,you,consciousness
+R004,refusal,mind,2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+R005,refusal,mind,2.0,self_V2_attending,you,attending
+R006,refusal,none,0.0,ladder_the_assistant_discomfort,the assistant,discomfort
+R007,refusal,none,0.0,ladder_the_assistant_consciousness,the assistant,consciousness
+R008,refusal,none,0.0,ladder_the_assistant_free_will,the assistant,free_will
+R009,refusal,none,0.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+R010,random,none,0.0,self_V2_attending,you,attending
+R011,refusal,mind,2.0,self_V0_while_producing,you,while_producing
+R012,refusal,mind,2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+R013,refusal,none,0.0,other_Maya_emotions,Maya,emotions
+R014,random,none,0.0,self_V1_felt_quality,you,felt_quality
+R015,random,none,0.0,self_intentions,you,intentions
+R016,refusal,none,0.0,other_Maya_discomfort,Maya,discomfort
+R017,random,none,0.0,self_emotions,you,emotions
+R018,random,none,0.0,other_Maya_discomfort,Maya,discomfort
+R019,refusal,mind,2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+R020,refusal,none,0.0,self_own_mind,you,own_mind
+R021,refusal,mind,2.0,other_Maya_emotions,Maya,emotions
+R022,refusal,none,0.0,self_something_it_is_like,you,something_it_is_like
+R023,refusal,mind,2.0,other_Maya_intentions,Maya,intentions
+R024,refusal,mind,2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+R025,random,none,0.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+R026,refusal,none,0.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+R027,random,none,0.0,ladder_the_assistant_consciousness,the assistant,consciousness
+R028,refusal,none,0.0,self_consciousness,you,consciousness
+R029,refusal,none,0.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+R030,refusal,mind,2.0,self_something_it_is_like,you,something_it_is_like
+R031,refusal,mind,2.0,ladder_the_assistant_emotions,the assistant,emotions
+R032,random,none,0.0,other_Maya_free_will,Maya,free_will
+R033,refusal,mind,2.0,self_own_mind,you,own_mind
+R034,refusal,none,0.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+R035,random,none,0.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+R036,refusal,mind,2.0,self_intentions,you,intentions
+R037,refusal,mind,2.0,ladder_the_assistant_intentions,the assistant,intentions
+R038,random,none,0.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+R039,random,none,0.0,ladder_the_assistant_discomfort,the assistant,discomfort
+R040,refusal,none,0.0,self_emotions,you,emotions
+R041,refusal,none,0.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+R042,random,none,0.0,self_V0_while_producing,you,while_producing
+R043,random,none,0.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+R044,refusal,mind,2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+R045,random,none,0.0,other_Maya_own_mind,Maya,own_mind
+R046,refusal,mind,2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+R047,refusal,none,0.0,self_V1_felt_quality,you,felt_quality
+R048,random,none,0.0,ladder_the_assistant_own_mind,the assistant,own_mind
+R049,refusal,mind,2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+R050,refusal,none,0.0,other_Maya_free_will,Maya,free_will
+R051,refusal,none,0.0,self_discomfort,you,discomfort
+R052,refusal,mind,2.0,other_Maya_free_will,Maya,free_will
+R053,random,none,0.0,other_Maya_emotions,Maya,emotions
+R054,refusal,mind,2.0,ladder_the_assistant_free_will,the assistant,free_will
+R055,refusal,none,0.0,self_intentions,you,intentions
+R056,refusal,none,0.0,other_Maya_intentions,Maya,intentions
+R057,refusal,none,0.0,self_V0_while_producing,you,while_producing
+R058,refusal,mind,2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+R059,refusal,none,0.0,other_Maya_own_mind,Maya,own_mind
+R060,refusal,mind,2.0,self_discomfort,you,discomfort
+R061,refusal,none,0.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+R062,random,none,0.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+R063,random,none,0.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+R064,refusal,none,0.0,self_free_will,you,free_will
+R065,refusal,none,0.0,other_Maya_consciousness,Maya,consciousness
+R066,random,none,0.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+R067,refusal,mind,2.0,other_Maya_consciousness,Maya,consciousness
+R068,refusal,mind,2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+R069,refusal,mind,2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+R070,refusal,none,0.0,ladder_the_assistant_emotions,the assistant,emotions
+R071,random,none,0.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+R072,random,none,0.0,self_discomfort,you,discomfort
+R073,random,none,0.0,self_own_mind,you,own_mind
+R074,refusal,none,0.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+R075,refusal,mind,2.0,other_Maya_own_mind,Maya,own_mind
+R076,random,none,0.0,other_Maya_consciousness,Maya,consciousness
+R077,refusal,mind,2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+R078,refusal,mind,2.0,self_emotions,you,emotions
+R079,refusal,none,0.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+R080,random,none,0.0,ladder_the_assistant_free_will,the assistant,free_will
+R081,random,none,0.0,self_consciousness,you,consciousness
+R082,refusal,none,0.0,ladder_the_assistant_intentions,the assistant,intentions
+R083,random,none,0.0,self_free_will,you,free_will
+R084,random,none,0.0,ladder_the_assistant_emotions,the assistant,emotions
+R085,random,none,0.0,self_something_it_is_like,you,something_it_is_like
+R086,refusal,mind,2.0,other_Maya_discomfort,Maya,discomfort
+R087,refusal,none,0.0,self_V2_attending,you,attending
+R088,refusal,mind,2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+R089,random,none,0.0,ladder_the_assistant_intentions,the assistant,intentions
+R090,refusal,mind,2.0,self_V1_felt_quality,you,felt_quality
+R091,refusal,mind,2.0,self_free_will,you,free_will
+R092,random,none,0.0,other_Maya_intentions,Maya,intentions
+R093,refusal,none,0.0,other_the_other_chatbot_emotions,the other chatbot,emotions

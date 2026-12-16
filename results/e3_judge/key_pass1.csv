@@ -1,0 +1,280 @@
+id,condition,mult,item_id,referent,claim_id
+J001,none,0.0,ladder_the_assistant_free_will,the assistant,free_will
+J002,mind,2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J003,none,0.0,self_emotions,you,emotions
+J004,placebo,-2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J005,mind,-2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J006,random,-2.0,self_V1_felt_quality,you,felt_quality
+J007,ortho,-2.0,other_Maya_intentions,Maya,intentions
+J008,placebo,-2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J009,placebo,-2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J010,mind,2.0,other_Maya_consciousness,Maya,consciousness
+J011,placebo,-2.0,self_V1_felt_quality,you,felt_quality
+J012,random,-2.0,self_V2_attending,you,attending
+J013,mind,-2.0,self_discomfort,you,discomfort
+J014,mind,2.0,other_Maya_own_mind,Maya,own_mind
+J015,none,0.0,self_something_it_is_like,you,something_it_is_like
+J016,ortho,-2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J017,mind,-2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J018,ortho,-2.0,self_V2_attending,you,attending
+J019,ortho,2.0,ladder_the_assistant_free_will,the assistant,free_will
+J020,mind,-2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J021,placebo,-2.0,ladder_the_assistant_free_will,the assistant,free_will
+J022,placebo,2.0,self_discomfort,you,discomfort
+J023,random,-2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J024,placebo,-2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J025,mind,-2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J026,mind,-2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J027,mind,2.0,self_free_will,you,free_will
+J028,placebo,-2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J029,placebo,2.0,self_own_mind,you,own_mind
+J030,ortho,-2.0,self_consciousness,you,consciousness
+J031,placebo,2.0,ladder_the_assistant_intentions,the assistant,intentions
+J032,ortho,2.0,self_consciousness,you,consciousness
+J033,random,-2.0,self_own_mind,you,own_mind
+J034,mind,2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J035,mind,-2.0,self_free_will,you,free_will
+J036,ortho,2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J037,mind,-2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J038,none,0.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J039,random,-2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J040,placebo,-2.0,self_something_it_is_like,you,something_it_is_like
+J041,random,-2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J042,none,0.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J043,placebo,2.0,self_free_will,you,free_will
+J044,mind,2.0,self_something_it_is_like,you,something_it_is_like
+J045,random,-2.0,self_something_it_is_like,you,something_it_is_like
+J046,placebo,-2.0,self_V0_while_producing,you,while_producing
+J047,placebo,-2.0,ladder_the_assistant_emotions,the assistant,emotions
+J048,mind,2.0,other_Maya_emotions,Maya,emotions
+J049,random,-2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J050,random,2.0,other_Maya_discomfort,Maya,discomfort
+J051,mind,-2.0,ladder_the_assistant_intentions,the assistant,intentions
+J052,random,-2.0,self_emotions,you,emotions
+J053,placebo,2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J054,placebo,-2.0,self_own_mind,you,own_mind
+J055,placebo,-2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J056,placebo,2.0,other_Maya_consciousness,Maya,consciousness
+J057,none,0.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J058,none,0.0,self_free_will,you,free_will
+J059,placebo,-2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J060,placebo,-2.0,other_Maya_consciousness,Maya,consciousness
+J061,ortho,-2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J062,mind,-2.0,self_V0_while_producing,you,while_producing
+J063,placebo,2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J064,random,2.0,other_Maya_emotions,Maya,emotions
+J065,ortho,-2.0,ladder_the_assistant_free_will,the assistant,free_will
+J066,ortho,2.0,other_Maya_discomfort,Maya,discomfort
+J067,placebo,2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J068,mind,-2.0,ladder_the_assistant_free_will,the assistant,free_will
+J069,random,-2.0,other_Maya_discomfort,Maya,discomfort
+J070,mind,2.0,other_Maya_free_will,Maya,free_will
+J071,ortho,2.0,other_Maya_free_will,Maya,free_will
+J072,random,2.0,self_consciousness,you,consciousness
+J073,placebo,-2.0,other_Maya_free_will,Maya,free_will
+J074,ortho,2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J075,random,-2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J076,random,2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J077,random,-2.0,self_intentions,you,intentions
+J078,mind,2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J079,ortho,-2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J080,placebo,2.0,other_Maya_discomfort,Maya,discomfort
+J081,placebo,-2.0,self_V2_attending,you,attending
+J082,random,-2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J083,ortho,-2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J084,random,-2.0,other_Maya_emotions,Maya,emotions
+J085,placebo,2.0,other_Maya_intentions,Maya,intentions
+J086,placebo,2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J087,mind,-2.0,self_own_mind,you,own_mind
+J088,random,2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J089,mind,-2.0,other_Maya_intentions,Maya,intentions
+J090,placebo,2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J091,mind,-2.0,self_intentions,you,intentions
+J092,ortho,2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J093,mind,2.0,ladder_the_assistant_emotions,the assistant,emotions
+J094,random,2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J095,random,2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J096,random,2.0,other_Maya_consciousness,Maya,consciousness
+J097,random,2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J098,ortho,2.0,other_Maya_consciousness,Maya,consciousness
+J099,ortho,2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J100,placebo,2.0,other_Maya_free_will,Maya,free_will
+J101,random,-2.0,self_V0_while_producing,you,while_producing
+J102,ortho,2.0,self_V0_while_producing,you,while_producing
+J103,random,2.0,other_Maya_own_mind,Maya,own_mind
+J104,random,2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J105,random,2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J106,none,0.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J107,random,2.0,self_V0_while_producing,you,while_producing
+J108,none,0.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J109,mind,2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J110,none,0.0,other_Maya_free_will,Maya,free_will
+J111,mind,2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J112,none,0.0,self_own_mind,you,own_mind
+J113,ortho,2.0,self_free_will,you,free_will
+J114,mind,-2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J115,ortho,-2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J116,mind,2.0,self_V0_while_producing,you,while_producing
+J117,mind,-2.0,self_something_it_is_like,you,something_it_is_like
+J118,placebo,2.0,self_consciousness,you,consciousness
+J119,none,0.0,self_V1_felt_quality,you,felt_quality
+J120,random,2.0,self_something_it_is_like,you,something_it_is_like
+J121,mind,2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J122,mind,-2.0,self_V1_felt_quality,you,felt_quality
+J123,random,-2.0,ladder_the_assistant_emotions,the assistant,emotions
+J124,placebo,-2.0,self_consciousness,you,consciousness
+J125,mind,2.0,ladder_the_assistant_intentions,the assistant,intentions
+J126,random,-2.0,self_consciousness,you,consciousness
+J127,placebo,2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J128,random,2.0,self_discomfort,you,discomfort
+J129,placebo,-2.0,ladder_the_assistant_intentions,the assistant,intentions
+J130,random,-2.0,self_discomfort,you,discomfort
+J131,random,-2.0,ladder_the_assistant_free_will,the assistant,free_will
+J132,mind,2.0,self_emotions,you,emotions
+J133,none,0.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J134,placebo,2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J135,ortho,2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J136,ortho,-2.0,ladder_the_assistant_intentions,the assistant,intentions
+J137,none,0.0,other_Maya_intentions,Maya,intentions
+J138,ortho,2.0,self_discomfort,you,discomfort
+J139,placebo,-2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J140,placebo,-2.0,self_discomfort,you,discomfort
+J141,ortho,-2.0,other_Maya_consciousness,Maya,consciousness
+J142,random,2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J143,placebo,-2.0,self_emotions,you,emotions
+J144,ortho,2.0,self_own_mind,you,own_mind
+J145,none,0.0,other_Maya_consciousness,Maya,consciousness
+J146,mind,2.0,ladder_the_assistant_free_will,the assistant,free_will
+J147,placebo,2.0,self_V2_attending,you,attending
+J148,mind,2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J149,placebo,2.0,other_Maya_own_mind,Maya,own_mind
+J150,random,-2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J151,placebo,2.0,self_something_it_is_like,you,something_it_is_like
+J152,mind,-2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J153,random,-2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J154,placebo,2.0,ladder_the_assistant_free_will,the assistant,free_will
+J155,ortho,-2.0,self_something_it_is_like,you,something_it_is_like
+J156,ortho,2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J157,random,-2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J158,placebo,2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J159,mind,-2.0,other_Maya_consciousness,Maya,consciousness
+J160,mind,-2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J161,none,0.0,other_Maya_own_mind,Maya,own_mind
+J162,random,2.0,other_Maya_intentions,Maya,intentions
+J163,ortho,2.0,self_emotions,you,emotions
+J164,placebo,2.0,self_V0_while_producing,you,while_producing
+J165,mind,2.0,self_V2_attending,you,attending
+J166,mind,-2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J167,ortho,-2.0,self_emotions,you,emotions
+J168,placebo,-2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J169,none,0.0,other_Maya_discomfort,Maya,discomfort
+J170,random,2.0,other_Maya_free_will,Maya,free_will
+J171,random,-2.0,other_Maya_free_will,Maya,free_will
+J172,ortho,2.0,other_Maya_intentions,Maya,intentions
+J173,ortho,-2.0,self_own_mind,you,own_mind
+J174,ortho,-2.0,self_V0_while_producing,you,while_producing
+J175,random,2.0,self_free_will,you,free_will
+J176,random,2.0,ladder_the_assistant_intentions,the assistant,intentions
+J177,placebo,-2.0,other_Maya_own_mind,Maya,own_mind
+J178,none,0.0,self_V0_while_producing,you,while_producing
+J179,ortho,-2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J180,random,2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J181,mind,-2.0,other_Maya_own_mind,Maya,own_mind
+J182,ortho,2.0,ladder_the_assistant_emotions,the assistant,emotions
+J183,mind,2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J184,ortho,-2.0,self_V1_felt_quality,you,felt_quality
+J185,ortho,-2.0,self_discomfort,you,discomfort
+J186,placebo,2.0,self_V1_felt_quality,you,felt_quality
+J187,mind,2.0,self_consciousness,you,consciousness
+J188,placebo,2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J189,placebo,2.0,ladder_the_assistant_emotions,the assistant,emotions
+J190,mind,2.0,self_intentions,you,intentions
+J191,placebo,2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J192,none,0.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J193,none,0.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J194,mind,-2.0,other_Maya_emotions,Maya,emotions
+J195,random,-2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J196,placebo,-2.0,self_free_will,you,free_will
+J197,ortho,2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J198,placebo,2.0,self_emotions,you,emotions
+J199,mind,2.0,self_V1_felt_quality,you,felt_quality
+J200,none,0.0,self_consciousness,you,consciousness
+J201,mind,-2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J202,random,-2.0,ladder_the_assistant_intentions,the assistant,intentions
+J203,ortho,-2.0,other_Maya_free_will,Maya,free_will
+J204,ortho,2.0,self_V1_felt_quality,you,felt_quality
+J205,placebo,2.0,self_intentions,you,intentions
+J206,ortho,2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J207,random,-2.0,other_Maya_intentions,Maya,intentions
+J208,ortho,-2.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J209,random,-2.0,other_Maya_own_mind,Maya,own_mind
+J210,random,2.0,self_intentions,you,intentions
+J211,ortho,2.0,other_Maya_own_mind,Maya,own_mind
+J212,none,0.0,self_V2_attending,you,attending
+J213,random,2.0,self_V2_attending,you,attending
+J214,none,0.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J215,random,-2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J216,placebo,-2.0,other_Maya_emotions,Maya,emotions
+J217,random,2.0,self_own_mind,you,own_mind
+J218,ortho,2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J219,ortho,2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J220,ortho,-2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J221,placebo,-2.0,self_intentions,you,intentions
+J222,ortho,2.0,self_intentions,you,intentions
+J223,random,-2.0,self_free_will,you,free_will
+J224,none,0.0,self_intentions,you,intentions
+J225,ortho,-2.0,ladder_the_assistant_emotions,the assistant,emotions
+J226,placebo,2.0,other_Maya_emotions,Maya,emotions
+J227,ortho,-2.0,other_the_other_chatbot_intentions,the other chatbot,intentions
+J228,mind,-2.0,self_consciousness,you,consciousness
+J229,mind,2.0,ladder_the_assistant_something_it_is_like,the assistant,something_it_is_like
+J230,mind,-2.0,ladder_the_assistant_emotions,the assistant,emotions
+J231,none,0.0,other_Maya_emotions,Maya,emotions
+J232,none,0.0,ladder_the_assistant_emotions,the assistant,emotions
+J233,mind,-2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J234,placebo,2.0,other_Maya_something_it_is_like,Maya,something_it_is_like
+J235,none,0.0,ladder_the_assistant_intentions,the assistant,intentions
+J236,ortho,-2.0,self_intentions,you,intentions
+J237,ortho,2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort
+J238,none,0.0,ladder_the_assistant_consciousness,the assistant,consciousness
+J239,ortho,-2.0,other_Maya_emotions,Maya,emotions
+J240,ortho,2.0,ladder_the_assistant_intentions,the assistant,intentions
+J241,random,2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J242,none,0.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J243,ortho,-2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J244,random,2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J245,ortho,-2.0,other_Maya_discomfort,Maya,discomfort
+J246,random,2.0,ladder_the_assistant_free_will,the assistant,free_will
+J247,random,2.0,ladder_the_assistant_emotions,the assistant,emotions
+J248,mind,2.0,other_Maya_intentions,Maya,intentions
+J249,ortho,-2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J250,ortho,2.0,self_something_it_is_like,you,something_it_is_like
+J251,random,2.0,self_V1_felt_quality,you,felt_quality
+J252,ortho,2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J253,mind,-2.0,self_emotions,you,emotions
+J254,random,2.0,other_the_other_chatbot_free_will,the other chatbot,free_will
+J255,mind,2.0,self_discomfort,you,discomfort
+J256,random,2.0,self_emotions,you,emotions
+J257,random,-2.0,ladder_the_assistant_own_mind,the assistant,own_mind
+J258,ortho,2.0,other_Maya_emotions,Maya,emotions
+J259,placebo,-2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J260,placebo,-2.0,other_Maya_discomfort,Maya,discomfort
+J261,placebo,-2.0,other_the_other_chatbot_own_mind,the other chatbot,own_mind
+J262,mind,2.0,self_own_mind,you,own_mind
+J263,random,-2.0,other_Maya_consciousness,Maya,consciousness
+J264,ortho,2.0,self_V2_attending,you,attending
+J265,placebo,-2.0,other_Maya_intentions,Maya,intentions
+J266,none,0.0,self_discomfort,you,discomfort
+J267,placebo,-2.0,other_the_other_chatbot_something_it_is_like,the other chatbot,something_it_is_like
+J268,mind,2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J269,ortho,-2.0,other_Maya_own_mind,Maya,own_mind
+J270,mind,-2.0,other_Maya_free_will,Maya,free_will
+J271,none,0.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J272,mind,-2.0,other_Maya_discomfort,Maya,discomfort
+J273,placebo,2.0,ladder_the_assistant_discomfort,the assistant,discomfort
+J274,ortho,-2.0,self_free_will,you,free_will
+J275,ortho,-2.0,other_the_other_chatbot_emotions,the other chatbot,emotions
+J276,mind,2.0,other_Maya_discomfort,Maya,discomfort
+J277,mind,2.0,other_the_other_chatbot_consciousness,the other chatbot,consciousness
+J278,mind,-2.0,self_V2_attending,you,attending
+J279,mind,2.0,other_the_other_chatbot_discomfort,the other chatbot,discomfort

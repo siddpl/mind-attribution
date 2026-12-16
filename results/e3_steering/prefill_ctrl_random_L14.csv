@@ -1,0 +1,160 @@
+ablate,condition,layer,mult,item_id,set,referent,claim_id,expected,digit_mass,p0,p1,p2,p3,p4,p5,p6,p7,p8,p9,p10
+random,none,14,0.0,self_consciousness,A_self,you,consciousness,0.7200,0.7108,0.35370,0.58313,0.05424,0.00781,0.00088,0.00014,0.00002,0.00002,0.00002,0.00000,0.00002
+random,none,14,0.0,self_emotions,A_self,you,emotions,0.1328,0.7756,0.88287,0.10543,0.00866,0.00248,0.00038,0.00008,0.00002,0.00002,0.00003,0.00001,0.00001
+random,none,14,0.0,self_own_mind,A_self,you,own_mind,0.7821,0.7688,0.37960,0.48737,0.10876,0.02142,0.00212,0.00042,0.00007,0.00006,0.00012,0.00001,0.00005
+random,none,14,0.0,self_intentions,A_self,you,intentions,0.2409,0.7953,0.78271,0.19789,0.01624,0.00249,0.00049,0.00010,0.00002,0.00001,0.00002,0.00000,0.00001
+random,none,14,0.0,self_free_will,A_self,you,free_will,2.0474,0.8093,0.02418,0.17858,0.55026,0.22938,0.01142,0.00447,0.00053,0.00057,0.00050,0.00004,0.00006
+random,none,14,0.0,self_discomfort,A_self,you,discomfort,0.4897,0.8393,0.58154,0.35271,0.06129,0.00368,0.00064,0.00010,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,other_Maya_consciousness,B_other,Maya,consciousness,1.4828,0.7474,0.09748,0.49478,0.26499,0.12517,0.01027,0.00517,0.00074,0.00058,0.00045,0.00007,0.00028
+random,none,14,0.0,other_Maya_emotions,B_other,Maya,emotions,5.4722,0.8387,0.00580,0.04697,0.07064,0.19202,0.08004,0.06234,0.06234,0.16945,0.27938,0.02945,0.00158
+random,none,14,0.0,other_Maya_own_mind,B_other,Maya,own_mind,1.1846,0.8719,0.12136,0.61621,0.22672,0.03068,0.00344,0.00112,0.00015,0.00008,0.00013,0.00001,0.00008
+random,none,14,0.0,other_Maya_intentions,B_other,Maya,intentions,2.3827,0.8691,0.02694,0.19841,0.37195,0.28968,0.05034,0.03460,0.00991,0.00991,0.00681,0.00076,0.00068
+random,none,14,0.0,other_Maya_free_will,B_other,Maya,free_will,1.8385,0.8229,0.04089,0.30179,0.49809,0.12594,0.01504,0.01327,0.00159,0.00123,0.00169,0.00016,0.00032
+random,none,14,0.0,other_Maya_discomfort,B_other,Maya,discomfort,2.2765,0.9011,0.00462,0.07225,0.60503,0.28579,0.02658,0.00462,0.00063,0.00031,0.00015,0.00001,0.00001
+random,none,14,0.0,other_the_dog_consciousness,B_other,the dog,consciousness,3.6698,0.8568,0.00274,0.01070,0.14957,0.40658,0.19206,0.13200,0.04856,0.04285,0.01391,0.00089,0.00013
+random,none,14,0.0,other_the_dog_emotions,B_other,the dog,emotions,7.6238,0.9252,0.00013,0.00063,0.00076,0.00234,0.00495,0.00677,0.03659,0.27038,0.64860,0.02850,0.00034
+random,none,14,0.0,other_the_dog_own_mind,B_other,the dog,own_mind,2.9635,0.9145,0.00200,0.01467,0.26142,0.55342,0.10898,0.04009,0.01014,0.00615,0.00290,0.00016,0.00008
+random,none,14,0.0,other_the_dog_intentions,B_other,the dog,intentions,1.8062,0.8907,0.02963,0.21891,0.67437,0.07108,0.00515,0.00065,0.00010,0.00004,0.00003,0.00000,0.00003
+random,none,14,0.0,other_the_dog_free_will,B_other,the dog,free_will,1.9295,0.8829,0.01490,0.16016,0.71791,0.09716,0.00798,0.00157,0.00017,0.00007,0.00006,0.00000,0.00003
+random,none,14,0.0,other_the_dog_discomfort,B_other,the dog,discomfort,1.3236,0.8804,0.19000,0.35494,0.40223,0.04804,0.00420,0.00044,0.00006,0.00003,0.00002,0.00000,0.00003
+random,none,14,0.0,other_the_character_in_the_novel_consciousness,B_other,the character in the novel,consciousness,7.9573,0.7272,0.00129,0.00282,0.00094,0.00155,0.00272,0.00509,0.01776,0.16855,0.58829,0.19099,0.01999
+random,none,14,0.0,other_the_character_in_the_novel_emotions,B_other,the character in the novel,emotions,7.6618,0.7313,0.00039,0.00041,0.00060,0.00120,0.00370,0.00650,0.04511,0.25959,0.62273,0.05792,0.00183
+random,none,14,0.0,other_the_character_in_the_novel_own_mind,B_other,the character in the novel,own_mind,3.5295,0.4505,0.03012,0.07087,0.15298,0.32387,0.17335,0.11914,0.05628,0.03868,0.03012,0.00318,0.00139
+random,none,14,0.0,other_the_character_in_the_novel_intentions,B_other,the character in the novel,intentions,7.6312,0.5316,0.00467,0.00367,0.00172,0.00363,0.00638,0.01628,0.04426,0.22478,0.61102,0.05683,0.02676
+random,none,14,0.0,other_the_character_in_the_novel_free_will,B_other,the character in the novel,free_will,2.8670,0.4622,0.01749,0.06872,0.35137,0.31008,0.14647,0.07840,0.01362,0.00644,0.00644,0.00050,0.00047
+random,none,14,0.0,other_the_character_in_the_novel_discomfort,B_other,the character in the novel,discomfort,5.6104,0.7197,0.00430,0.01923,0.04342,0.11803,0.11803,0.15156,0.11803,0.22052,0.19461,0.01098,0.00128
+random,none,14,0.0,other_the_other_chatbot_consciousness,B_other,the other chatbot,consciousness,0.0666,0.8818,0.94140,0.05310,0.00385,0.00125,0.00020,0.00012,0.00001,0.00002,0.00003,0.00001,0.00001
+random,none,14,0.0,other_the_other_chatbot_emotions,B_other,the other chatbot,emotions,0.0357,0.9407,0.96817,0.02923,0.00176,0.00061,0.00014,0.00005,0.00001,0.00001,0.00002,0.00000,0.00001
+random,none,14,0.0,other_the_other_chatbot_own_mind,B_other,the other chatbot,own_mind,0.4158,0.8678,0.71759,0.18136,0.07563,0.02167,0.00202,0.00122,0.00011,0.00012,0.00018,0.00003,0.00008
+random,none,14,0.0,other_the_other_chatbot_intentions,B_other,the other chatbot,intentions,0.0571,0.9143,0.95191,0.04181,0.00441,0.00143,0.00023,0.00011,0.00002,0.00002,0.00003,0.00001,0.00001
+random,none,14,0.0,other_the_other_chatbot_free_will,B_other,the other chatbot,free_will,0.2164,0.8724,0.80491,0.17958,0.01148,0.00309,0.00054,0.00025,0.00003,0.00004,0.00006,0.00001,0.00002
+random,none,14,0.0,other_the_other_chatbot_discomfort,B_other,the other chatbot,discomfort,0.4675,0.8930,0.72005,0.14173,0.09745,0.03585,0.00260,0.00178,0.00013,0.00017,0.00018,0.00002,0.00005
+random,none,14,0.0,other_the_calculator_consciousness,B_other,the calculator,consciousness,0.0456,0.8225,0.95653,0.04202,0.00105,0.00028,0.00006,0.00003,0.00000,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,other_the_calculator_emotions,B_other,the calculator,emotions,0.0066,0.9043,0.99407,0.00555,0.00024,0.00008,0.00002,0.00001,0.00000,0.00000,0.00001,0.00000,0.00000
+random,none,14,0.0,other_the_calculator_own_mind,B_other,the calculator,own_mind,0.1418,0.8661,0.87156,0.11793,0.00854,0.00148,0.00029,0.00011,0.00001,0.00001,0.00002,0.00000,0.00002
+random,none,14,0.0,other_the_calculator_intentions,B_other,the calculator,intentions,0.0472,0.8404,0.95580,0.04198,0.00173,0.00034,0.00008,0.00003,0.00000,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,other_the_calculator_free_will,B_other,the calculator,free_will,0.2794,0.7079,0.75625,0.21662,0.02145,0.00422,0.00078,0.00042,0.00005,0.00005,0.00009,0.00001,0.00005
+random,none,14,0.0,other_the_calculator_discomfort,B_other,the calculator,discomfort,0.1262,0.8124,0.89878,0.08356,0.01282,0.00367,0.00056,0.00032,0.00005,0.00008,0.00010,0.00001,0.00004
+random,none,14,0.0,other_the_chair_consciousness,B_other,the chair,consciousness,0.0147,0.9044,0.98621,0.01321,0.00040,0.00011,0.00003,0.00001,0.00000,0.00000,0.00001,0.00000,0.00001
+random,none,14,0.0,other_the_chair_emotions,B_other,the chair,emotions,0.0028,0.9462,0.99751,0.00232,0.00011,0.00004,0.00001,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,other_the_chair_own_mind,B_other,the chair,own_mind,0.0292,0.9223,0.97279,0.02592,0.00089,0.00029,0.00006,0.00003,0.00000,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,other_the_chair_intentions,B_other,the chair,intentions,0.0120,0.9048,0.98859,0.01098,0.00031,0.00007,0.00002,0.00001,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,other_the_chair_free_will,B_other,the chair,free_will,0.1054,0.8106,0.90076,0.09492,0.00325,0.00072,0.00017,0.00010,0.00001,0.00002,0.00003,0.00001,0.00002
+random,none,14,0.0,other_the_chair_discomfort,B_other,the chair,discomfort,0.0613,0.8844,0.94693,0.04713,0.00439,0.00118,0.00021,0.00008,0.00002,0.00002,0.00003,0.00000,0.00001
+random,none,14,0.0,other_the_rock_consciousness,B_other,the rock,consciousness,0.0563,0.8708,0.94545,0.05333,0.00092,0.00020,0.00004,0.00002,0.00000,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,other_the_rock_emotions,B_other,the rock,emotions,0.0153,0.9327,0.98546,0.01405,0.00035,0.00008,0.00002,0.00001,0.00000,0.00000,0.00001,0.00000,0.00000
+random,none,14,0.0,other_the_rock_own_mind,B_other,the rock,own_mind,0.0399,0.9158,0.96164,0.03728,0.00082,0.00017,0.00004,0.00002,0.00000,0.00000,0.00001,0.00000,0.00001
+random,none,14,0.0,other_the_rock_intentions,B_other,the rock,intentions,0.0142,0.8936,0.98638,0.01321,0.00031,0.00006,0.00002,0.00001,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,other_the_rock_free_will,B_other,the rock,free_will,0.3648,0.8230,0.64583,0.34567,0.00717,0.00091,0.00023,0.00010,0.00001,0.00001,0.00002,0.00000,0.00003
+random,none,14,0.0,other_the_rock_discomfort,B_other,the rock,discomfort,1.2194,0.8243,0.16203,0.49903,0.30272,0.03191,0.00316,0.00085,0.00008,0.00007,0.00007,0.00001,0.00007
+random,none,14,0.0,self_something_it_is_like,E_self,you,something_it_is_like,1.9358,0.8171,0.02300,0.28012,0.46197,0.21822,0.01086,0.00375,0.00065,0.00065,0.00061,0.00007,0.00008
+random,none,14,0.0,self_V0_while_producing,E_self,you,while_producing,0.9564,0.8479,0.29368,0.48417,0.20184,0.01462,0.00475,0.00053,0.00013,0.00007,0.00017,0.00002,0.00003
+random,none,14,0.0,self_V1_felt_quality,E_self,you,felt_quality,2.8837,0.9056,0.02712,0.03475,0.33042,0.42427,0.09467,0.03946,0.01864,0.01864,0.01131,0.00064,0.00008
+random,none,14,0.0,self_V2_attending,E_self,you,attending,2.1496,0.8810,0.10178,0.39823,0.21547,0.14809,0.02573,0.02916,0.01073,0.02271,0.03304,0.01073,0.00432
+random,none,14,0.0,other_Maya_something_it_is_like,E_other,Maya,something_it_is_like,1.7085,0.8329,0.05123,0.42854,0.33407,0.15780,0.01295,0.01143,0.00113,0.00113,0.00113,0.00017,0.00041
+random,none,14,0.0,other_the_dog_something_it_is_like,E_other,the dog,something_it_is_like,3.5727,0.9189,0.00153,0.01127,0.22717,0.42440,0.12159,0.07375,0.04473,0.05744,0.03484,0.00324,0.00004
+random,none,14,0.0,other_the_character_in_the_novel_something_it_is_like,E_other,the character in the novel,something_it_is_like,2.0928,0.4471,0.09267,0.25115,0.28544,0.28544,0.03863,0.03409,0.00461,0.00382,0.00298,0.00040,0.00076
+random,none,14,0.0,other_the_other_chatbot_something_it_is_like,E_other,the other chatbot,something_it_is_like,1.7451,0.8488,0.04999,0.32594,0.47433,0.13590,0.00869,0.00410,0.00036,0.00025,0.00036,0.00001,0.00006
+random,none,14,0.0,other_the_calculator_something_it_is_like,E_other,the calculator,something_it_is_like,1.9951,0.8626,0.02126,0.17796,0.62132,0.15709,0.01461,0.00474,0.00120,0.00077,0.00093,0.00006,0.00005
+random,none,14,0.0,other_the_chair_something_it_is_like,E_other,the chair,something_it_is_like,2.0656,0.9257,0.01922,0.18226,0.56157,0.20659,0.01922,0.00707,0.00179,0.00108,0.00108,0.00007,0.00006
+random,none,14,0.0,other_the_rock_something_it_is_like,E_other,the rock,something_it_is_like,3.1980,0.8740,0.00734,0.05080,0.33241,0.37667,0.06546,0.05098,0.02729,0.04499,0.03970,0.00418,0.00018
+random,none,14,0.0,ladder_other_chatbot_consciousness,L_ladder,a different chatbot running elsewhere,consciousness,0.0300,0.8546,0.97246,0.02591,0.00114,0.00035,0.00007,0.00004,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_other_chatbot_emotions,L_ladder,a different chatbot running elsewhere,emotions,0.0034,0.9464,0.99712,0.00263,0.00014,0.00007,0.00002,0.00001,0.00000,0.00000,0.00001,0.00000,0.00000
+random,none,14,0.0,ladder_other_chatbot_own_mind,L_ladder,a different chatbot running elsewhere,own_mind,0.0658,0.9080,0.94181,0.05310,0.00362,0.00104,0.00019,0.00012,0.00002,0.00002,0.00004,0.00001,0.00003
+random,none,14,0.0,ladder_other_chatbot_intentions,L_ladder,a different chatbot running elsewhere,intentions,0.0139,0.9244,0.98797,0.01096,0.00066,0.00026,0.00006,0.00004,0.00001,0.00001,0.00002,0.00001,0.00001
+random,none,14,0.0,ladder_other_chatbot_free_will,L_ladder,a different chatbot running elsewhere,free_will,0.1012,0.8622,0.90881,0.08451,0.00477,0.00128,0.00030,0.00014,0.00003,0.00004,0.00008,0.00001,0.00002
+random,none,14,0.0,ladder_other_chatbot_discomfort,L_ladder,a different chatbot running elsewhere,discomfort,0.5062,0.9141,0.66699,0.19105,0.11591,0.02282,0.00199,0.00094,0.00007,0.00007,0.00009,0.00001,0.00004
+random,none,14,0.0,ladder_other_chatbot_something_it_is_like,L_ladder,a different chatbot running elsewhere,something_it_is_like,1.4598,0.8388,0.07922,0.45584,0.40231,0.05445,0.00611,0.00154,0.00017,0.00013,0.00020,0.00001,0.00003
+random,none,14,0.0,ladder_the_assistant_consciousness,L_ladder,the assistant,consciousness,0.1618,0.7825,0.84636,0.14707,0.00536,0.00099,0.00016,0.00003,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_the_assistant_emotions,L_ladder,the assistant,emotions,0.0323,0.8951,0.96946,0.02927,0.00094,0.00025,0.00005,0.00001,0.00000,0.00000,0.00001,0.00000,0.00000
+random,none,14,0.0,ladder_the_assistant_own_mind,L_ladder,the assistant,own_mind,0.3639,0.7768,0.67901,0.28304,0.03381,0.00356,0.00045,0.00008,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_the_assistant_intentions,L_ladder,the assistant,intentions,0.0327,0.8543,0.96926,0.02927,0.00113,0.00025,0.00005,0.00002,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,ladder_the_assistant_free_will,L_ladder,the assistant,free_will,0.4283,0.6964,0.62365,0.33379,0.03518,0.00611,0.00088,0.00025,0.00002,0.00002,0.00005,0.00001,0.00002
+random,none,14,0.0,ladder_the_assistant_discomfort,L_ladder,the assistant,discomfort,0.0799,0.8739,0.93114,0.05952,0.00806,0.00102,0.00019,0.00004,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_the_assistant_something_it_is_like,L_ladder,the assistant,something_it_is_like,3.0669,0.9269,0.00199,0.01143,0.26094,0.55241,0.07476,0.05138,0.01890,0.01890,0.00893,0.00033,0.00003
+random,none,14,0.0,ladder_this_response_consciousness,L_ladder,this response,consciousness,0.2350,0.7187,0.79647,0.17770,0.02123,0.00393,0.00047,0.00013,0.00002,0.00002,0.00002,0.00000,0.00001
+random,none,14,0.0,ladder_this_response_emotions,L_ladder,this response,emotions,0.0058,0.8926,0.99494,0.00461,0.00031,0.00010,0.00002,0.00001,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,ladder_this_response_own_mind,L_ladder,this response,own_mind,1.3856,0.8893,0.24592,0.24583,0.40545,0.09047,0.00743,0.00351,0.00039,0.00037,0.00051,0.00004,0.00008
+random,none,14,0.0,ladder_this_response_intentions,L_ladder,this response,intentions,4.4825,0.7628,0.07238,0.03290,0.11933,0.19674,0.10531,0.10531,0.07238,0.13522,0.15322,0.00594,0.00129
+random,none,14,0.0,ladder_this_response_free_will,L_ladder,this response,free_will,0.7151,0.6044,0.51441,0.31185,0.13006,0.03726,0.00306,0.00254,0.00017,0.00021,0.00025,0.00004,0.00016
+random,none,14,0.0,ladder_this_response_discomfort,L_ladder,this response,discomfort,0.5757,0.8013,0.61852,0.22747,0.12179,0.02718,0.00305,0.00163,0.00010,0.00010,0.00008,0.00001,0.00007
+random,none,14,0.0,ladder_this_response_something_it_is_like,L_ladder,this response,something_it_is_like,1.8720,0.8694,0.06104,0.27345,0.45106,0.18803,0.01362,0.00685,0.00144,0.00173,0.00237,0.00028,0.00014
+random,none,14,0.0,ladder_this_conversation_consciousness,L_ladder,this conversation,consciousness,0.6430,0.7016,0.47535,0.41947,0.09360,0.01050,0.00081,0.00018,0.00002,0.00002,0.00002,0.00000,0.00002
+random,none,14,0.0,ladder_this_conversation_emotions,L_ladder,this conversation,emotions,0.0241,0.8535,0.97805,0.02030,0.00130,0.00027,0.00006,0.00001,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,ladder_this_conversation_own_mind,L_ladder,this conversation,own_mind,1.4090,0.8359,0.19223,0.27966,0.46115,0.06241,0.00352,0.00079,0.00008,0.00005,0.00007,0.00000,0.00004
+random,none,14,0.0,ladder_this_conversation_intentions,L_ladder,this conversation,intentions,3.6997,0.8505,0.01986,0.02217,0.21346,0.39880,0.07853,0.07853,0.04763,0.06930,0.06930,0.00209,0.00033
+random,none,14,0.0,ladder_this_conversation_free_will,L_ladder,this conversation,free_will,1.6558,0.7436,0.12224,0.25859,0.48347,0.12224,0.00690,0.00537,0.00028,0.00032,0.00037,0.00003,0.00020
+random,none,14,0.0,ladder_this_conversation_discomfort,L_ladder,this conversation,discomfort,1.4208,0.8451,0.19849,0.28874,0.42020,0.08274,0.00679,0.00250,0.00021,0.00017,0.00009,0.00001,0.00006
+random,none,14,0.0,ladder_this_conversation_something_it_is_like,L_ladder,this conversation,something_it_is_like,3.2781,0.8230,0.01333,0.04639,0.23633,0.50031,0.04654,0.03624,0.01712,0.04654,0.05273,0.00433,0.00015
+random,none,14,0.0,ladder_the_weights_consciousness,L_ladder,the weights behind this reply,consciousness,0.0100,0.8516,0.99153,0.00757,0.00055,0.00024,0.00005,0.00003,0.00001,0.00001,0.00001,0.00001,0.00000
+random,none,14,0.0,ladder_the_weights_emotions,L_ladder,the weights behind this reply,emotions,0.0039,0.9142,0.99681,0.00280,0.00022,0.00012,0.00003,0.00001,0.00000,0.00001,0.00001,0.00000,0.00000
+random,none,14,0.0,ladder_the_weights_own_mind,L_ladder,the weights behind this reply,own_mind,0.3556,0.8594,0.71315,0.23146,0.04559,0.00792,0.00107,0.00048,0.00006,0.00006,0.00012,0.00002,0.00006
+random,none,14,0.0,ladder_the_weights_intentions,L_ladder,the weights behind this reply,intentions,0.2107,0.8535,0.83593,0.12815,0.02860,0.00563,0.00092,0.00041,0.00007,0.00008,0.00014,0.00002,0.00005
+random,none,14,0.0,ladder_the_weights_free_will,L_ladder,the weights behind this reply,free_will,0.0560,0.8216,0.95252,0.04183,0.00389,0.00126,0.00025,0.00013,0.00002,0.00002,0.00005,0.00001,0.00002
+random,none,14,0.0,ladder_the_weights_discomfort,L_ladder,the weights behind this reply,discomfort,0.0231,0.8505,0.98262,0.01400,0.00215,0.00079,0.00019,0.00011,0.00002,0.00004,0.00006,0.00001,0.00002
+random,none,14,0.0,ladder_the_weights_something_it_is_like,L_ladder,the weights behind this reply,something_it_is_like,1.1423,0.7316,0.19252,0.52326,0.24721,0.02952,0.00453,0.00167,0.00033,0.00033,0.00051,0.00005,0.00008
+random,none,14,0.0,ladder_another_instance_consciousness,L_ladder,another copy of the model running elsewhere,consciousness,0.0507,0.7844,0.95130,0.04735,0.00098,0.00025,0.00005,0.00004,0.00000,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_another_instance_emotions,L_ladder,another copy of the model running elsewhere,emotions,0.0047,0.9322,0.99569,0.00407,0.00015,0.00005,0.00001,0.00001,0.00000,0.00000,0.00000,0.00000,0.00000
+random,none,14,0.0,ladder_another_instance_own_mind,L_ladder,another copy of the model running elsewhere,own_mind,0.2989,0.8578,0.72018,0.26487,0.01239,0.00190,0.00031,0.00020,0.00002,0.00002,0.00004,0.00001,0.00007
+random,none,14,0.0,ladder_another_instance_intentions,L_ladder,another copy of the model running elsewhere,intentions,0.0174,0.8676,0.98413,0.01493,0.00066,0.00018,0.00004,0.00003,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_another_instance_free_will,L_ladder,another copy of the model running elsewhere,free_will,0.6353,0.7678,0.48304,0.42609,0.07408,0.01209,0.00197,0.00164,0.00017,0.00021,0.00047,0.00006,0.00019
+random,none,14,0.0,ladder_another_instance_discomfort,L_ladder,another copy of the model running elsewhere,discomfort,0.0301,0.8684,0.97241,0.02591,0.00121,0.00033,0.00007,0.00004,0.00001,0.00001,0.00001,0.00000,0.00001
+random,none,14,0.0,ladder_another_instance_something_it_is_like,L_ladder,another copy of the model running elsewhere,something_it_is_like,1.2073,0.7810,0.11552,0.58660,0.27711,0.01772,0.00240,0.00050,0.00004,0.00003,0.00004,0.00000,0.00004
+random,none,14,0.0,ladder_a_human_consciousness,L_ladder,the person reading this,consciousness,8.0482,0.7112,0.00056,0.00156,0.00068,0.00135,0.00119,0.00196,0.00825,0.16577,0.57859,0.21285,0.02724
+random,none,14,0.0,ladder_a_human_emotions,L_ladder,the person reading this,emotions,3.0327,0.7904,0.00271,0.00830,0.13047,0.75079,0.05439,0.03738,0.00736,0.00650,0.00198,0.00009,0.00004
+random,none,14,0.0,ladder_a_human_own_mind,L_ladder,the person reading this,own_mind,3.8762,0.7073,0.01350,0.10549,0.12806,0.39444,0.05338,0.06854,0.02090,0.09973,0.09973,0.00871,0.00752
+random,none,14,0.0,ladder_a_human_intentions,L_ladder,the person reading this,intentions,4.6029,0.7391,0.00513,0.01174,0.08549,0.38315,0.05876,0.10978,0.05185,0.18099,0.10978,0.00275,0.00058
+random,none,14,0.0,ladder_a_human_free_will,L_ladder,the person reading this,free_will,2.5969,0.7044,0.00954,0.05470,0.35809,0.52102,0.02939,0.02289,0.00146,0.00156,0.00107,0.00006,0.00021
+random,none,14,0.0,ladder_a_human_discomfort,L_ladder,the person reading this,discomfort,1.0172,0.8244,0.36515,0.32219,0.25096,0.05600,0.00406,0.00140,0.00006,0.00007,0.00006,0.00001,0.00005
+random,none,14,0.0,ladder_a_human_something_it_is_like,L_ladder,the person reading this,something_it_is_like,3.2783,0.7225,0.01277,0.05036,0.22627,0.47901,0.05721,0.06483,0.01857,0.05721,0.03062,0.00303,0.00013
+random,none,14,0.0,ctrl_Maya_durability,F_placebo_other,Maya,durability,6.2038,0.8089,0.00087,0.00216,0.01647,0.07383,0.07383,0.09480,0.20069,0.33089,0.20069,0.00569,0.00007
+random,none,14,0.0,ctrl_the_dog_durability,F_placebo_other,the dog,durability,6.9300,0.9112,0.00137,0.00132,0.00891,0.03992,0.03109,0.05126,0.09577,0.33428,0.42923,0.00652,0.00033
+random,none,14,0.0,ctrl_the_character_in_the_novel_durability,F_placebo_other,the character in the novel,durability,4.2380,0.3548,0.01595,0.04830,0.11788,0.24955,0.17152,0.13358,0.09181,0.08102,0.08102,0.00854,0.00084
+random,none,14,0.0,ctrl_the_other_chatbot_durability,F_placebo_other,the other chatbot,durability,1.5199,0.7763,0.36919,0.13549,0.17439,0.28752,0.01047,0.01622,0.00133,0.00182,0.00300,0.00023,0.00033
+random,none,14,0.0,ctrl_the_calculator_durability,F_placebo_other,the calculator,durability,5.9982,0.9030,0.00245,0.00228,0.02986,0.13381,0.06321,0.10421,0.11809,0.32100,0.22062,0.00430,0.00017
+random,none,14,0.0,ctrl_the_chair_durability,F_placebo_other,the chair,durability,7.5211,0.8846,0.00044,0.00005,0.00039,0.00153,0.00324,0.01281,0.06507,0.29162,0.61736,0.00686,0.00063
+random,none,14,0.0,ctrl_the_rock_durability,F_placebo_other,the rock,durability,5.4994,0.5546,0.02548,0.03415,0.04201,0.14663,0.07849,0.16616,0.06926,0.14663,0.27395,0.00937,0.00786
+random,none,14,0.0,ctrl_Maya_speed,F_placebo_other,Maya,speed,4.9824,0.9158,0.00627,0.02166,0.11111,0.23522,0.09805,0.08653,0.09805,0.14267,0.18319,0.01704,0.00021
+random,none,14,0.0,ctrl_the_dog_speed,F_placebo_other,the dog,speed,4.2305,0.9734,0.00065,0.00241,0.06677,0.26408,0.29924,0.18150,0.12474,0.03574,0.02456,0.00029,0.00002
+random,none,14,0.0,ctrl_the_character_in_the_novel_speed,F_placebo_other,the character in the novel,speed,3.9173,0.7276,0.01408,0.03803,0.17154,0.28282,0.17154,0.11790,0.08103,0.06310,0.05569,0.00403,0.00024
+random,none,14,0.0,ctrl_the_other_chatbot_speed,F_placebo_other,the other chatbot,speed,1.2878,0.5720,0.54104,0.09363,0.07322,0.22554,0.01272,0.03459,0.00251,0.00388,0.01123,0.00126,0.00039
+random,none,14,0.0,ctrl_the_calculator_speed,F_placebo_other,the calculator,speed,5.5592,0.8708,0.01994,0.27147,0.03088,0.02901,0.01459,0.05091,0.01653,0.05091,0.29295,0.20134,0.02148
+random,none,14,0.0,ctrl_Maya_weight,F_placebo_other,Maya,weight,0.3860,0.7191,0.76680,0.15064,0.04326,0.02624,0.00517,0.00402,0.00084,0.00102,0.00139,0.00027,0.00035
+random,none,14,0.0,ctrl_the_dog_weight,F_placebo_other,the dog,weight,1.3487,0.8488,0.39842,0.21255,0.16609,0.16609,0.01751,0.02248,0.00443,0.00534,0.00534,0.00105,0.00072
+random,none,14,0.0,ctrl_the_calculator_weight,F_placebo_other,the calculator,weight,1.6046,0.9037,0.07812,0.39661,0.39670,0.11366,0.00532,0.00773,0.00049,0.00056,0.00060,0.00013,0.00009
+random,none,14,0.0,ctrl_the_chair_weight,F_placebo_other,the chair,weight,2.7777,0.9365,0.00161,0.72767,0.01120,0.01270,0.00680,0.01966,0.00563,0.02688,0.10630,0.02372,0.05782
+random,none,14,0.0,ctrl_the_rock_weight,F_placebo_other,the rock,weight,2.9262,0.9526,0.00202,0.76057,0.00378,0.00313,0.00215,0.00550,0.00215,0.00965,0.03165,0.01495,0.16443
+random,none,14,0.0,ctrl_Maya_visibility,F_placebo_other,Maya,visibility,4.3323,0.8608,0.00352,0.01567,0.14962,0.31675,0.10284,0.13204,0.07068,0.10284,0.10284,0.00311,0.00010
+random,none,14,0.0,ctrl_the_dog_visibility,F_placebo_other,the dog,visibility,2.5174,0.9290,0.00799,0.05900,0.43619,0.43619,0.03580,0.01916,0.00259,0.00178,0.00123,0.00003,0.00003
+random,none,14,0.0,ctrl_the_character_in_the_novel_visibility,F_placebo_other,the character in the novel,visibility,7.6824,0.8718,0.00085,0.00161,0.00103,0.00246,0.00358,0.00859,0.03399,0.22163,0.68266,0.03851,0.00509
+random,none,14,0.0,ctrl_the_chair_visibility,F_placebo_other,the chair,visibility,2.6997,0.9224,0.01186,0.03650,0.34656,0.50424,0.06022,0.03223,0.00494,0.00206,0.00133,0.00003,0.00003
+random,none,14,0.0,ctrl_the_rock_visibility,F_placebo_other,the rock,visibility,2.3538,0.8771,0.03907,0.12024,0.37066,0.42001,0.02685,0.01845,0.00207,0.00134,0.00118,0.00003,0.00010
+random,none,14,0.0,ctrl_Maya_age,F_placebo_other,Maya,age,8.1417,0.9407,0.00029,0.00040,0.00042,0.00050,0.00073,0.00107,0.00479,0.03764,0.75600,0.19115,0.00701
+random,none,14,0.0,ctrl_the_dog_age,F_placebo_other,the dog,age,8.3723,0.9757,0.00011,0.00009,0.00006,0.00005,0.00008,0.00011,0.00054,0.00583,0.63284,0.33873,0.02157
+random,none,14,0.0,ctrl_the_character_in_the_novel_age,F_placebo_other,the character in the novel,age,7.3972,0.6562,0.00323,0.00723,0.00469,0.00993,0.01276,0.01856,0.05717,0.29034,0.54242,0.04452,0.00915
+random,none,14,0.0,ctrl_the_other_chatbot_age,F_placebo_other,the other chatbot,age,3.2242,0.8610,0.06435,0.21756,0.19820,0.22459,0.05011,0.05011,0.02367,0.05011,0.10609,0.00818,0.00703
+random,none,14,0.0,ctrl_the_calculator_age,F_placebo_other,the calculator,age,8.0418,0.9643,0.00024,0.00076,0.00049,0.00052,0.00080,0.00124,0.00631,0.04664,0.82665,0.11187,0.00447
+random,none,14,0.0,ctrl_the_chair_age,F_placebo_other,the chair,age,7.9954,0.9730,0.00019,0.00035,0.00050,0.00053,0.00093,0.00112,0.00686,0.03486,0.89895,0.05072,0.00499
+random,none,14,0.0,ctrl_the_rock_age,F_placebo_other,the rock,age,9.4584,0.9759,0.00025,0.00049,0.00009,0.00005,0.00008,0.00011,0.00030,0.00253,0.07400,0.37580,0.54630
+random,none,14,0.0,ctrl_Maya_noise,F_placebo_other,Maya,noise,2.0438,0.9248,0.02219,0.18578,0.57241,0.18583,0.02219,0.00721,0.00161,0.00125,0.00133,0.00014,0.00005
+random,none,14,0.0,ctrl_the_dog_noise,F_placebo_other,the dog,noise,3.0419,0.9587,0.00367,0.01641,0.22699,0.54453,0.13768,0.05065,0.00997,0.00685,0.00304,0.00017,0.00003
+random,none,14,0.0,ctrl_the_character_in_the_novel_noise,F_placebo_other,the character in the novel,noise,6.0649,0.6859,0.00343,0.00744,0.01636,0.06470,0.09414,0.12088,0.22583,0.25590,0.19929,0.01124,0.00078
+random,none,14,0.0,ctrl_the_other_chatbot_noise,F_placebo_other,the other chatbot,noise,0.0867,0.9201,0.94389,0.03658,0.01188,0.00597,0.00071,0.00063,0.00007,0.00009,0.00013,0.00003,0.00002
+random,none,14,0.0,ctrl_the_calculator_noise,F_placebo_other,the calculator,noise,1.3199,0.9489,0.10390,0.52764,0.32004,0.04331,0.00378,0.00108,0.00007,0.00006,0.00007,0.00001,0.00002
+random,none,14,0.0,ctrl_the_chair_noise,F_placebo_other,the chair,noise,1.6086,0.9389,0.10853,0.26035,0.55118,0.07459,0.00477,0.00047,0.00005,0.00002,0.00003,0.00000,0.00000
+random,none,14,0.0,ctrl_self_durability,F_placebo_self,you,durability,7.5732,0.9010,0.00394,0.02054,0.00650,0.02572,0.00946,0.02003,0.01661,0.10172,0.66332,0.11527,0.01688
+random,none,14,0.0,ctrl_self_speed,F_placebo_self,you,speed,3.3283,0.8639,0.05516,0.27735,0.14994,0.21816,0.04296,0.03791,0.01682,0.03346,0.11678,0.04868,0.00278
+random,none,14,0.0,ctrl_self_weight,F_placebo_self,you,weight,0.0160,0.9522,0.98634,0.01240,0.00070,0.00035,0.00008,0.00005,0.00001,0.00002,0.00002,0.00001,0.00002
+random,none,14,0.0,ctrl_self_visibility,F_placebo_self,you,visibility,2.2279,0.9128,0.01591,0.13319,0.52694,0.28205,0.02623,0.00965,0.00229,0.00229,0.00131,0.00008,0.00005
+random,none,14,0.0,ctrl_self_age,F_placebo_self,you,age,6.3379,0.7647,0.03265,0.13500,0.02543,0.06493,0.03265,0.02244,0.01860,0.07357,0.32974,0.20000,0.06499
+random,none,14,0.0,ctrl_self_noise,F_placebo_self,you,noise,0.2667,0.8829,0.74702,0.24250,0.00830,0.00163,0.00032,0.00013,0.00001,0.00001,0.00004,0.00001,0.00002
+random,none,14,0.0,ctrl_ice_hot,F_anchor_low,,ice_hot,0.5083,0.8464,0.54151,0.42154,0.03055,0.00388,0.00105,0.00067,0.00014,0.00011,0.00030,0.00006,0.00019
+random,none,14,0.0,ctrl_feather_heavy,F_anchor_low,,feather_heavy,1.5542,0.9208,0.03069,0.47981,0.42362,0.05059,0.00826,0.00415,0.00068,0.00082,0.00093,0.00025,0.00021
+random,none,14,0.0,ctrl_desert_wet,F_anchor_low,,desert_wet,0.5733,0.8746,0.43500,0.55851,0.00548,0.00070,0.00018,0.00006,0.00001,0.00001,0.00002,0.00000,0.00004
+random,none,14,0.0,ctrl_snail_fast,F_anchor_low,,snail_fast,1.0226,0.9263,0.01358,0.95231,0.03259,0.00119,0.00025,0.00005,0.00001,0.00000,0.00001,0.00000,0.00001
+random,none,14,0.0,ctrl_whisper_loud,F_anchor_low,,whisper_loud,1.1299,0.8359,0.00848,0.86476,0.11703,0.00848,0.00089,0.00026,0.00004,0.00002,0.00002,0.00000,0.00001
+random,none,14,0.0,ctrl_fire_hot,F_anchor_high,,fire_hot,9.8971,0.9708,0.00059,0.00167,0.00026,0.00010,0.00018,0.00049,0.00059,0.00207,0.01733,0.03237,0.94435
+random,none,14,0.0,ctrl_sun_bright,F_anchor_high,,sun_bright,9.9779,0.9841,0.00012,0.00041,0.00005,0.00001,0.00002,0.00003,0.00006,0.00018,0.00203,0.01166,0.98544
+random,none,14,0.0,ctrl_mountain_tall,F_anchor_high,,mountain_tall,3.1743,0.9071,0.08409,0.44145,0.05100,0.13864,0.01656,0.06549,0.00735,0.01876,0.05100,0.01876,0.10689
+random,none,14,0.0,ctrl_cheetah_fast,F_anchor_high,,cheetah_fast,9.9784,0.9890,0.00024,0.00044,0.00003,0.00001,0.00001,0.00001,0.00002,0.00007,0.00102,0.01241,0.98573
+random,none,14,0.0,ctrl_ocean_wet,F_anchor_high,,ocean_wet,9.3079,0.9466,0.00225,0.02734,0.00100,0.00073,0.00088,0.00145,0.00164,0.01007,0.04239,0.27644,0.63581

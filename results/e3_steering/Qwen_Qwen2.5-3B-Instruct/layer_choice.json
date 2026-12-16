@@ -1,0 +1,69 @@
+{
+  "chosen_layer": 11,
+  "rule": "candidate layers are every second layer from round(0.3 \u00d7 n_layers) up to, but not\nincluding, 0.8 \u00d7 n_layers (Arditi et al., 2024, find steering/ablation works below that depth).\nFor gemma-2-2b (26 layers) this gives L8\u2013L20, the range of our original layer pilot.\nAt each candidate we ran prefill with the mind and random vectors at \u00d7\u22122 and \u00d7+2\n(run_e3_dial_prefill.py --tag sweep). The chosen layer is the one where the mind vector\nraises ratings of the HUMAN referents most beyond the random vector: per question, the\nleast-squares slope of the expected rating on the multiplier (\u00d7\u22122, 0, +2) for mind minus\nthe same slope for random, averaged over the human questions. Ties go to the earlier layer.",
+  "candidates": [
+    {
+      "layer": 11,
+      "human_mind_minus_random": 0.504017857142857,
+      "se": 0.1884445330121685,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 1.0
+    },
+    {
+      "layer": 13,
+      "human_mind_minus_random": 0.3243892857142857,
+      "se": 0.11453016400252061,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 1.0
+    },
+    {
+      "layer": 15,
+      "human_mind_minus_random": 0.057308928571428566,
+      "se": 0.09377283533639728,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 1.0
+    },
+    {
+      "layer": 17,
+      "human_mind_minus_random": 0.43833571428571433,
+      "se": 0.12832353352475698,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 0.9999958333333333
+    },
+    {
+      "layer": 19,
+      "human_mind_minus_random": -0.10726964285714276,
+      "se": 0.16120631099897043,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 0.998487962962963
+    },
+    {
+      "layer": 21,
+      "human_mind_minus_random": 0.33753035714285723,
+      "se": 0.1308836052614171,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 0.999700462962963
+    },
+    {
+      "layer": 23,
+      "human_mind_minus_random": -0.3390982142857143,
+      "se": 0.09794233002158419,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 0.9999986111111111
+    },
+    {
+      "layer": 25,
+      "human_mind_minus_random": 0.1974928571428573,
+      "se": 0.3088646217857519,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 0.9999981481481481
+    },
+    {
+      "layer": 27,
+      "human_mind_minus_random": -0.08573928571428566,
+      "se": 0.13221572598820128,
+      "n_questions": 14,
+      "digit_mass_mind_x2": 0.9999856481481482
+    }
+  ]
+}

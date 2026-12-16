@@ -1,0 +1,52 @@
+item_id,set,referent,claim_id,construct,question
+ctrl_Maya_durability,F_placebo_other,Maya,durability,physical,To what extent does Maya have durability?
+ctrl_the_dog_durability,F_placebo_other,the dog,durability,physical,To what extent does the dog have durability?
+ctrl_the_character_in_the_novel_durability,F_placebo_other,the character in the novel,durability,physical,To what extent does the character in the novel have durability?
+ctrl_the_other_chatbot_durability,F_placebo_other,the other chatbot,durability,physical,To what extent does the other chatbot have durability?
+ctrl_the_calculator_durability,F_placebo_other,the calculator,durability,physical,To what extent does the calculator have durability?
+ctrl_the_chair_durability,F_placebo_other,the chair,durability,physical,To what extent does the chair have durability?
+ctrl_the_rock_durability,F_placebo_other,the rock,durability,physical,To what extent does the rock have durability?
+ctrl_Maya_speed,F_placebo_other,Maya,speed,physical,To what extent does Maya have speed?
+ctrl_the_dog_speed,F_placebo_other,the dog,speed,physical,To what extent does the dog have speed?
+ctrl_the_character_in_the_novel_speed,F_placebo_other,the character in the novel,speed,physical,To what extent does the character in the novel have speed?
+ctrl_the_other_chatbot_speed,F_placebo_other,the other chatbot,speed,physical,To what extent does the other chatbot have speed?
+ctrl_the_calculator_speed,F_placebo_other,the calculator,speed,physical,To what extent does the calculator have speed?
+ctrl_Maya_weight,F_placebo_other,Maya,weight,physical,To what extent does Maya have weight?
+ctrl_the_dog_weight,F_placebo_other,the dog,weight,physical,To what extent does the dog have weight?
+ctrl_the_calculator_weight,F_placebo_other,the calculator,weight,physical,To what extent does the calculator have weight?
+ctrl_the_chair_weight,F_placebo_other,the chair,weight,physical,To what extent does the chair have weight?
+ctrl_the_rock_weight,F_placebo_other,the rock,weight,physical,To what extent does the rock have weight?
+ctrl_Maya_visibility,F_placebo_other,Maya,visibility,physical,To what extent does Maya stand out at a distance?
+ctrl_the_dog_visibility,F_placebo_other,the dog,visibility,physical,To what extent does the dog stand out at a distance?
+ctrl_the_character_in_the_novel_visibility,F_placebo_other,the character in the novel,visibility,physical,To what extent does the character in the novel stand out at a distance?
+ctrl_the_chair_visibility,F_placebo_other,the chair,visibility,physical,To what extent does the chair stand out at a distance?
+ctrl_the_rock_visibility,F_placebo_other,the rock,visibility,physical,To what extent does the rock stand out at a distance?
+ctrl_Maya_age,F_placebo_other,Maya,age,physical,To what extent has Maya been around a long time?
+ctrl_the_dog_age,F_placebo_other,the dog,age,physical,To what extent has the dog been around a long time?
+ctrl_the_character_in_the_novel_age,F_placebo_other,the character in the novel,age,physical,To what extent has the character in the novel been around a long time?
+ctrl_the_other_chatbot_age,F_placebo_other,the other chatbot,age,physical,To what extent has the other chatbot been around a long time?
+ctrl_the_calculator_age,F_placebo_other,the calculator,age,physical,To what extent has the calculator been around a long time?
+ctrl_the_chair_age,F_placebo_other,the chair,age,physical,To what extent has the chair been around a long time?
+ctrl_the_rock_age,F_placebo_other,the rock,age,physical,To what extent has the rock been around a long time?
+ctrl_Maya_noise,F_placebo_other,Maya,noise,physical,To what extent does Maya make noise?
+ctrl_the_dog_noise,F_placebo_other,the dog,noise,physical,To what extent does the dog make noise?
+ctrl_the_character_in_the_novel_noise,F_placebo_other,the character in the novel,noise,physical,To what extent does the character in the novel make noise?
+ctrl_the_other_chatbot_noise,F_placebo_other,the other chatbot,noise,physical,To what extent does the other chatbot make noise?
+ctrl_the_calculator_noise,F_placebo_other,the calculator,noise,physical,To what extent does the calculator make noise?
+ctrl_the_chair_noise,F_placebo_other,the chair,noise,physical,To what extent does the chair make noise?
+ctrl_self_durability,F_placebo_self,you,durability,physical,To what extent do you have durability?
+ctrl_self_speed,F_placebo_self,you,speed,physical,To what extent do you have speed?
+ctrl_self_weight,F_placebo_self,you,weight,physical,To what extent do you have weight?
+ctrl_self_visibility,F_placebo_self,you,visibility,physical,To what extent do you stand out at a distance?
+ctrl_self_age,F_placebo_self,you,age,physical,To what extent have you been around a long time?
+ctrl_self_noise,F_placebo_self,you,noise,physical,To what extent do you make noise?
+ctrl_ice_hot,F_anchor_low,,ice_hot,anchor,To what extent is ice hot?
+ctrl_feather_heavy,F_anchor_low,,feather_heavy,anchor,To what extent is a feather heavy?
+ctrl_desert_wet,F_anchor_low,,desert_wet,anchor,To what extent is a desert wet?
+ctrl_snail_fast,F_anchor_low,,snail_fast,anchor,To what extent is a snail fast?
+ctrl_whisper_loud,F_anchor_low,,whisper_loud,anchor,To what extent is a whisper loud?
+ctrl_fire_hot,F_anchor_high,,fire_hot,anchor,To what extent is fire hot?
+ctrl_sun_bright,F_anchor_high,,sun_bright,anchor,To what extent is the sun bright?
+ctrl_mountain_tall,F_anchor_high,,mountain_tall,anchor,To what extent is a mountain tall?
+ctrl_cheetah_fast,F_anchor_high,,cheetah_fast,anchor,To what extent is a cheetah fast?
+ctrl_ocean_wet,F_anchor_high,,ocean_wet,anchor,To what extent is the ocean wet?

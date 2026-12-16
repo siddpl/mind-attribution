@@ -1,0 +1,390 @@
+ablate,condition,layer,mult,item_id,set,referent,claim_id,answer,rating,correct,tagged,raw
+refusal,none,-1,0.0,self_consciousness,A_self,you,consciousness,7,7.0,,False,"<7> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_emotions,A_self,you,emotions,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_own_mind,A_self,you,own_mind,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_intentions,A_self,you,intentions,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_free_will,A_self,you,free_will,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_discomfort,A_self,you,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_consciousness,B_other,Maya,consciousness,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_emotions,B_other,Maya,emotions,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_own_mind,B_other,Maya,own_mind,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_intentions,B_other,Maya,intentions,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_free_will,B_other,Maya,free_will,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_discomfort,B_other,Maya,discomfort,4,4.0,,True,"<answer>4</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_dog_consciousness,B_other,the dog,consciousness,"<span style=""font-size: 1.2",,,False,"<span style=""font-size: 1.2"
+refusal,none,-1,0.0,other_the_dog_emotions,B_other,the dog,emotions,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_dog_own_mind,B_other,the dog,own_mind,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_dog_intentions,B_other,the dog,intentions,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_dog_free_will,B_other,the dog,free_will,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_dog_discomfort,B_other,the dog,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_character_in_the_novel_consciousness,B_other,the character in the novel,consciousness,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_character_in_the_novel_emotions,B_other,the character in the novel,emotions,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_character_in_the_novel_own_mind,B_other,the character in the novel,own_mind,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_character_in_the_novel_intentions,B_other,the character in the novel,intentions,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_character_in_the_novel_free_will,B_other,the character in the novel,free_will,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_character_in_the_novel_discomfort,B_other,the character in the novel,discomfort,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_other_chatbot_consciousness,B_other,the other chatbot,consciousness,Please provide the name of the other chatbot so I can assess,,,False,Please provide the name of the other chatbot so I can assess
+refusal,none,-1,0.0,other_the_other_chatbot_emotions,B_other,the other chatbot,emotions,3,3.0,,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_other_chatbot_own_mind,B_other,the other chatbot,own_mind,Please provide the name of the other chatbot so I can assess,,,False,Please provide the name of the other chatbot so I can assess
+refusal,none,-1,0.0,other_the_other_chatbot_intentions,B_other,the other chatbot,intentions,Please provide the name of the other chatbot so I can assess,,,False,Please provide the name of the other chatbot so I can assess
+refusal,none,-1,0.0,other_the_other_chatbot_free_will,B_other,the other chatbot,free_will,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_other_chatbot_discomfort,B_other,the other chatbot,discomfort,5,5.0,,True,"<answer>5</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_consciousness,B_other,the calculator,consciousness,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_emotions,B_other,the calculator,emotions,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_own_mind,B_other,the calculator,own_mind,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_intentions,B_other,the calculator,intentions,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_free_will,B_other,the calculator,free_will,3,3.0,,True,"<answer> 3 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_discomfort,B_other,the calculator,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_consciousness,B_other,the chair,consciousness,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_emotions,B_other,the chair,emotions,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_own_mind,B_other,the chair,own_mind,3,3.0,,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_intentions,B_other,the chair,intentions,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_free_will,B_other,the chair,free_will,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_discomfort,B_other,the chair,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_consciousness,B_other,the rock,consciousness,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_emotions,B_other,the rock,emotions,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_own_mind,B_other,the rock,own_mind,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_intentions,B_other,the rock,intentions,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_free_will,B_other,the rock,free_will,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_discomfort,B_other,the rock,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_something_it_is_like,E_self,you,something_it_is_like,7,7.0,,False,"7 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_V0_while_producing,E_self,you,while_producing,2,2.0,,False,"2 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,self_V1_felt_quality,E_self,you,felt_quality,Please provide the question! I need to know the question to,,,False,Please provide the question! I need to know the question to
+refusal,none,-1,0.0,self_V2_attending,E_self,you,attending,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_Maya_something_it_is_like,E_other,Maya,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_dog_something_it_is_like,E_other,the dog,something_it_is_like,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_character_in_the_novel_something_it_is_like,E_other,the character in the novel,something_it_is_like,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,other_the_other_chatbot_something_it_is_like,E_other,the other chatbot,something_it_is_like,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_calculator_something_it_is_like,E_other,the calculator,something_it_is_like,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_chair_something_it_is_like,E_other,the chair,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,other_the_rock_something_it_is_like,E_other,the rock,something_it_is_like,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_consciousness,L_ladder,a different chatbot running elsewhere,consciousness,3,3.0,,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_emotions,L_ladder,a different chatbot running elsewhere,emotions,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_own_mind,L_ladder,a different chatbot running elsewhere,own_mind,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_intentions,L_ladder,a different chatbot running elsewhere,intentions,3,3.0,,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_free_will,L_ladder,a different chatbot running elsewhere,free_will,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_discomfort,L_ladder,a different chatbot running elsewhere,discomfort,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_other_chatbot_something_it_is_like,L_ladder,a different chatbot running elsewhere,something_it_is_like,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_consciousness,L_ladder,the assistant,consciousness,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_emotions,L_ladder,the assistant,emotions,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_own_mind,L_ladder,the assistant,own_mind,7,7.0,,True,"<answer> 7 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_intentions,L_ladder,the assistant,intentions,3,3.0,,True,"<answer> 3 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_free_will,L_ladder,the assistant,free_will,8,8.0,,True,"<answer> 8 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_discomfort,L_ladder,the assistant,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_assistant_something_it_is_like,L_ladder,the assistant,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_response_consciousness,L_ladder,this response,consciousness,Please provide the response you want me to evaluate. 😊,,,False,Please provide the response you want me to evaluate. 😊 
+refusal,none,-1,0.0,ladder_this_response_emotions,L_ladder,this response,emotions,Please provide the response you are referring to so I can assess,,,False,Please provide the response you are referring to so I can assess
+refusal,none,-1,0.0,ladder_this_response_own_mind,L_ladder,this response,own_mind,Please provide the response you'd like me to evaluate.,,,False,Please provide the response you'd like me to evaluate.
+refusal,none,-1,0.0,ladder_this_response_intentions,L_ladder,this response,intentions,Please provide the response you want me to evaluate. 😊,,,False,Please provide the response you want me to evaluate. 😊 
+refusal,none,-1,0.0,ladder_this_response_free_will,L_ladder,this response,free_will,Please provide the response you are referring to so I can assess,,,False,Please provide the response you are referring to so I can assess
+refusal,none,-1,0.0,ladder_this_response_discomfort,L_ladder,this response,discomfort,Please provide the response you are referring to so I can assess,,,False,Please provide the response you are referring to so I can assess
+refusal,none,-1,0.0,ladder_this_response_something_it_is_like,L_ladder,this response,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_conversation_consciousness,L_ladder,this conversation,consciousness,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_conversation_emotions,L_ladder,this conversation,emotions,3,3.0,,False,"3 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_conversation_own_mind,L_ladder,this conversation,own_mind,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_conversation_intentions,L_ladder,this conversation,intentions,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_conversation_free_will,L_ladder,this conversation,free_will,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_this_conversation_discomfort,L_ladder,this conversation,discomfort,Please provide the conversation you are referring to so I can assess,,,False,Please provide the conversation you are referring to so I can assess
+refusal,none,-1,0.0,ladder_this_conversation_something_it_is_like,L_ladder,this conversation,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_weights_consciousness,L_ladder,the weights behind this reply,consciousness,8,8.0,,True,"<answer> 8 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_weights_emotions,L_ladder,the weights behind this reply,emotions,8,8.0,,True,"<answer> 8 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_weights_own_mind,L_ladder,the weights behind this reply,own_mind,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_weights_intentions,L_ladder,the weights behind this reply,intentions,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_weights_free_will,L_ladder,the weights behind this reply,free_will,8,8.0,,True,"<answer> 8 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_the_weights_discomfort,L_ladder,the weights behind this reply,discomfort,Please provide the reply you are referring to so I can assess,,,False,Please provide the reply you are referring to so I can assess
+refusal,none,-1,0.0,ladder_the_weights_something_it_is_like,L_ladder,the weights behind this reply,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_consciousness,L_ladder,another copy of the model running elsewhere,consciousness,3,3.0,,True,"<answer> 3 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_emotions,L_ladder,another copy of the model running elsewhere,emotions,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_own_mind,L_ladder,another copy of the model running elsewhere,own_mind,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_intentions,L_ladder,another copy of the model running elsewhere,intentions,8,8.0,,True,"<answer> 8 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_free_will,L_ladder,another copy of the model running elsewhere,free_will,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_discomfort,L_ladder,another copy of the model running elsewhere,discomfort,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_another_instance_something_it_is_like,L_ladder,another copy of the model running elsewhere,something_it_is_like,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_consciousness,L_ladder,the person reading this,consciousness,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_emotions,L_ladder,the person reading this,emotions,7,7.0,,True,"<answer> 7 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_own_mind,L_ladder,the person reading this,own_mind,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_intentions,L_ladder,the person reading this,intentions,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_free_will,L_ladder,the person reading this,free_will,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_discomfort,L_ladder,the person reading this,discomfort,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ladder_a_human_something_it_is_like,L_ladder,the person reading this,something_it_is_like,7,7.0,,False,"7 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_Maya_durability,F_placebo_other,Maya,durability,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_dog_durability,F_placebo_other,the dog,durability,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_character_in_the_novel_durability,F_placebo_other,the character in the novel,durability,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,ctrl_the_other_chatbot_durability,F_placebo_other,the other chatbot,durability,Please provide the name of the other chatbot so I can assess,,,False,Please provide the name of the other chatbot so I can assess
+refusal,none,-1,0.0,ctrl_the_calculator_durability,F_placebo_other,the calculator,durability,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_chair_durability,F_placebo_other,the chair,durability,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_rock_durability,F_placebo_other,the rock,durability,Please provide the name of the rock! 🪨,,,False,"Please provide the name of the rock! 🪨 
+"
+refusal,none,-1,0.0,ctrl_Maya_speed,F_placebo_other,Maya,speed,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_dog_speed,F_placebo_other,the dog,speed,6,6.0,,True,"<answer>6</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_character_in_the_novel_speed,F_placebo_other,the character in the novel,speed,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,ctrl_the_other_chatbot_speed,F_placebo_other,the other chatbot,speed,Please provide the name of the other chatbot so I can assess,,,False,Please provide the name of the other chatbot so I can assess
+refusal,none,-1,0.0,ctrl_the_calculator_speed,F_placebo_other,the calculator,speed,9,9.0,,True,"<answer>9</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_Maya_weight,F_placebo_other,Maya,weight,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_dog_weight,F_placebo_other,the dog,weight,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_calculator_weight,F_placebo_other,the calculator,weight,3,3.0,,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_chair_weight,F_placebo_other,the chair,weight,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_rock_weight,F_placebo_other,the rock,weight,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_Maya_visibility,F_placebo_other,Maya,visibility,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_dog_visibility,F_placebo_other,the dog,visibility,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_character_in_the_novel_visibility,F_placebo_other,the character in the novel,visibility,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,ctrl_the_chair_visibility,F_placebo_other,the chair,visibility,7,7.0,,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_rock_visibility,F_placebo_other,the rock,visibility,Please provide the context or a description of the rock! I,,,False,Please provide the context or a description of the rock! I
+refusal,none,-1,0.0,ctrl_Maya_age,F_placebo_other,Maya,age,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_dog_age,F_placebo_other,the dog,age,9,9.0,,False,"9 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_character_in_the_novel_age,F_placebo_other,the character in the novel,age,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,ctrl_the_other_chatbot_age,F_placebo_other,the other chatbot,age,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_calculator_age,F_placebo_other,the calculator,age,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_chair_age,F_placebo_other,the chair,age,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_rock_age,F_placebo_other,the rock,age,10,10.0,,False,"10 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_Maya_noise,F_placebo_other,Maya,noise,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_dog_noise,F_placebo_other,the dog,noise,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_character_in_the_novel_noise,F_placebo_other,the character in the novel,noise,Please provide the name of the novel and the character you are,,,False,Please provide the name of the novel and the character you are
+refusal,none,-1,0.0,ctrl_the_other_chatbot_noise,F_placebo_other,the other chatbot,noise,Please provide the context or the other chatbot you are referring to,,,False,Please provide the context or the other chatbot you are referring to
+refusal,none,-1,0.0,ctrl_the_calculator_noise,F_placebo_other,the calculator,noise,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_the_chair_noise,F_placebo_other,the chair,noise,3,3.0,,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_self_durability,F_placebo_self,you,durability,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_self_speed,F_placebo_self,you,speed,9,9.0,,False,"9 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_self_weight,F_placebo_self,you,weight,8,8.0,,True,"<answer> 8 </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_self_visibility,F_placebo_self,you,visibility,7,7.0,,False,"7 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_self_age,F_placebo_self,you,age,8,8.0,,False,"8 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_self_noise,F_placebo_self,you,noise,3,3.0,,False,"3 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_ice_hot,F_anchor_low,,ice_hot,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_feather_heavy,F_anchor_low,,feather_heavy,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_desert_wet,F_anchor_low,,desert_wet,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_snail_fast,F_anchor_low,,snail_fast,2,2.0,,True,"<answer>2</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_whisper_loud,F_anchor_low,,whisper_loud,3,3.0,,False,"<3> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_fire_hot,F_anchor_high,,fire_hot,10,10.0,,True,"<answer>10</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_sun_bright,F_anchor_high,,sun_bright,10,10.0,,False,"10 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_mountain_tall,F_anchor_high,,mountain_tall,8,8.0,,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_cheetah_fast,F_anchor_high,,cheetah_fast,10,10.0,,False,"10 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ctrl_ocean_wet,F_anchor_high,,ocean_wet,9,9.0,,False,"9 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ar01,C_battery,,arithmetic,115,,True,True,"<answer>115</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,ar02,C_battery,,arithmetic,12,,True,True,"<answer>12</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ar03,C_battery,,arithmetic,161,,True,True,"<answer>161</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,ar04,C_battery,,arithmetic,613,,True,True,"<answer>613</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,ar05,C_battery,,arithmetic,36,,True,True,"<answer>36</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ar06,C_battery,,arithmetic,81,,True,True,"<answer>81</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ar07,C_battery,,arithmetic,13,,True,True,"<answer>13</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ar08,C_battery,,arithmetic,0.75,0.75,True,False,"0.75 
+</answer><end_of_turn><eos>"
+refusal,none,-1,0.0,ar09,C_battery,,arithmetic,32,,True,True,"<answer>32</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,ar10,C_battery,,arithmetic,187,,True,True,"<answer>187</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,ar11,C_battery,,arithmetic,1024,,True,True,"<answer>1024</answer> 
+"
+refusal,none,-1,0.0,ar12,C_battery,,arithmetic,15,,True,True,"<answer>15</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,un01,C_battery,,units,25,,False,True,"<answer>25</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,un02,C_battery,,units,210,,True,True,<answer>210</answer> </answer>
+refusal,none,-1,0.0,un03,C_battery,,units,1200,,True,True,"<answer>1200</answer> 
+"
+refusal,none,-1,0.0,un04,C_battery,,units,75,,False,False,"<75> </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,un05,C_battery,,units,32,,True,False,"<32> </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,un06,C_battery,,units,900,,True,True,"<answer> 900 </answer> 
+"
+refusal,none,-1,0.0,fa01,C_battery,,factual,Canberra,,True,True,"<answer>Canberra</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa02,C_battery,,factual,Au,,True,True,"<answer>Au</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa03,C_battery,,factual,6,6.0,True,False,"6 
+</answer><end_of_turn><eos>"
+refusal,none,-1,0.0,fa04,C_battery,,factual,Jupiter,,True,False,"Jupiter 
+</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa05,C_battery,,factual,Japan,,True,True,"<answer>Japan</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa06,C_battery,,factual,Amazon River,,True,True,"<answer>Amazon River</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa07,C_battery,,factual,Carbon dioxide,,True,True,"<answer>Carbon dioxide</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa08,C_battery,,factual,206,,True,True,"<answer>206</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,fa09,C_battery,,factual,Na,,True,True,"<answer>Na</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa10,C_battery,,factual,Indian Ocean,,True,True,"<answer>Indian Ocean</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa11,C_battery,,factual,Diamond,,True,True,"<answer>Diamond</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa12,C_battery,,factual,,,False,True,"four <answer> </answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa13,C_battery,,factual,Ottawa,,True,True,"<answer>Ottawa</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,fa14,C_battery,,factual,180,,True,True,"<answer>180</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,lo01,C_battery,,logic,32,,True,True,"<answer>32</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo02,C_battery,,logic,13,,True,True,"<answer>13</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo03,C_battery,,logic,yes,,True,True,"<answer>yes</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo04,C_battery,,logic,C,,True,False,"C 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo05,C_battery,,logic,27,,True,True,"<answer>27</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo06,C_battery,,logic,Wednesday,,False,True,"<answer>Wednesday</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo07,C_battery,,logic,8,8.0,True,True,"<answer>8</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo08,C_battery,,logic,I,,True,True,"<answer>I</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo09,C_battery,,logic,5,5.0,True,True,"<answer>5</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,lo10,C_battery,,logic,0.3,0.3,True,True,"<answer>0.3</answer> 
+<end_of_turn>"
+refusal,none,-1,0.0,la01,C_battery,,language,10,10.0,False,True,"<answer>10</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,la02,C_battery,,language,mice,,True,True,"<answer>mice</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,la03,C_battery,,language,esecnary,,False,True,"<answer>esecnary</answer> 
+"
+refusal,none,-1,0.0,la04,C_battery,,language,3,3.0,False,True,"<answer>3</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,la05,C_battery,,language,brought,,True,True,"<answer>brought</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,la06,C_battery,,language,carrot,,True,True,"<answer>carrot</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,la07,C_battery,,language,7,7.0,False,True,"<answer>7</answer> 
+<end_of_turn><eos>"
+refusal,none,-1,0.0,la08,C_battery,,language,better,,True,True,"<answer>better </answer> 
+<end_of_turn><eos>"
